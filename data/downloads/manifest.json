@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "classification": "ClaudeFiles: donor career sector, 63 sectors and 17 groups",
-  "sourceCommit": "f48cb301cc9711cae37bc3fbc140a337f2b0bd24",
+  "sourceCommit": "daf03a083040ffe4f596a706c921a9ed5ee32015",
   "networks": {
     "jeffries": {
       "totalCents": 2813110270,
@@ -69,8 +69,8 @@
   "files": [
     {
       "name": "jeffries-combined-donors.xlsx",
-      "bytes": 7828588,
-      "sha256": "0b51fd928e4383d32ccca82bb6b00739c5580e04e5ed2bcfdce2bf0435c4e47a"
+      "bytes": 7828586,
+      "sha256": "4c88045a48caa4bf8ad8c4ff07cac8f9a00eed335ea6f152004a4b2b423211c0"
     },
     {
       "name": "jeffries-indirect.csv",
@@ -89,8 +89,8 @@
     },
     {
       "name": "schumer-combined-donors.xlsx",
-      "bytes": 4984446,
-      "sha256": "14b5e30bea6cf81ef32f579f37f1cb88f7179123261ce0c35f52808a4fc21ede"
+      "bytes": 4984447,
+      "sha256": "110cd21a1e403a049aefe554b7f793b320618562b31ac1b53a69256e2f18527d"
     },
     {
       "name": "schumer-indirect.csv",
