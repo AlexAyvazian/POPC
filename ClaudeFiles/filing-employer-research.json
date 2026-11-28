@@ -18,7 +18,9 @@
       {
         "name": "FLENZO LC",
         "date": "2026-02-27",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862348740"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862348740",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -146,7 +148,9 @@
       {
         "name": "1731 SPRING GARDEN ASSOCIATES LP",
         "date": "2025-12-08",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607019874295948"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607019874295948",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "GAY CHACKER & MITTIN, P.C.",
@@ -536,7 +540,9 @@
       {
         "name": "HIRAOKA, W & R, LLC",
         "date": "2026-09-25",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916248307"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916248307",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "SABA SOFTWARE, INC.",
@@ -992,7 +998,9 @@
       {
         "name": "RFM DEVELOPMENT",
         "date": "2016-01-23",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201602199008495336"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201602199008495336",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -1280,7 +1288,9 @@
       {
         "name": "NEW FRONTIERS LLC",
         "date": "2014-09-24",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978370764"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978370764",
+        "sector": "Technology",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -1290,7 +1300,9 @@
       {
         "name": "NEW FRONTIERS LLC",
         "date": "2016-08-31",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209031575062"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209031575062",
+        "sector": "Technology",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -1352,7 +1364,9 @@
       {
         "name": "BLUE DOOR INC",
         "date": "2020-02-02",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008079261282284"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008079261282284",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "KELLER BENVENUTTI KIM, LLP",
@@ -1462,7 +1476,9 @@
       {
         "name": "BSTRONG, LLC",
         "date": "2024-12-25",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202501319752320452"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202501319752320452",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "CURVES",
@@ -1479,7 +1495,9 @@
       {
         "name": "CHT, LLC",
         "date": "2019-08-30",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201911209165722257"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201911209165722257",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -1893,7 +1911,9 @@
       {
         "name": "BECKER & SCHULZ",
         "date": "1992-10-20",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92020292525"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92020292525",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -2130,7 +2150,9 @@
       {
         "name": "RITA BOONE CONE ENTERPRISES INC",
         "date": "2021-05-18",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202106189449453145"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202106189449453145",
+        "sector": "Oil, Gas & Fuels",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -2264,7 +2286,9 @@
       {
         "name": "EMPRISE INVESTMENTS INC.",
         "date": "2024-05-13",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202406139648982159"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202406139648982159",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -2404,7 +2428,9 @@
       {
         "name": "NOLAN EVERITT DESIGNS",
         "date": "2024-01-13",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159633177651"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159633177651",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -2414,7 +2440,9 @@
       {
         "name": "NOLAN EVERITT DESIGNS",
         "date": "2024-01-13",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159633177651"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159633177651",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -2698,7 +2726,9 @@
       {
         "name": "FULL LIFE PRODUCTS",
         "date": "2016-11-02",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201612150200803651"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201612150200803651",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "NABISCO",
@@ -2764,7 +2794,9 @@
       {
         "name": "HAYS ENTERPRISES",
         "date": "2026-09-29",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921454054"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921454054",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3047,7 +3079,9 @@
       {
         "name": "FFN CORPORATION",
         "date": "2020-02-04",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496634936"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496634936",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3392,7 +3426,9 @@
       {
         "name": "ROBERTS TECHNICAL SERVICES",
         "date": "2016-09-28",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071224929"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071224929",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3457,7 +3493,9 @@
       {
         "name": "ELIZABETH NICKERSON LLC",
         "date": "2025-02-27",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202505239761711973"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202505239761711973",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "M H NICKERSON BUSINESS SERVICES",
@@ -3620,7 +3658,9 @@
       {
         "name": "GLOBAL PROSYS",
         "date": "2026-06-08",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875821671"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875821671",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3655,7 +3695,9 @@
       {
         "name": "BRAGMAN & CO",
         "date": "2020-08-17",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202009209275582195"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202009209275582195",
+        "sector": "Lobbying & Public Affairs",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "COLDWELL BANKER",
@@ -3696,12 +3738,16 @@
       {
         "name": "BIRCH LEAF MANAGEMENT LLC",
         "date": "2025-03-03",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914565124"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914565124",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "ROSS THALER & TULLY",
         "date": "2002-05-23",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?22020391630"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?22020391630",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3730,7 +3776,9 @@
       {
         "name": "RALPH & ARCHIE INC.",
         "date": "2020-07-02",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008209266443575"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008209266443575",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3907,7 +3955,9 @@
       {
         "name": "NEW FRONTIERS LLC",
         "date": "2014-09-24",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978370764"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978370764",
+        "sector": "Technology",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -3917,7 +3967,9 @@
       {
         "name": "NEW FRONTIERS LLC",
         "date": "2016-08-31",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209031575062"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209031575062",
+        "sector": "Technology",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -4014,7 +4066,9 @@
       {
         "name": "BLUE DOOR INC",
         "date": "2020-02-02",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008079261282284"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008079261282284",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "User-supplied business classification"
       },
       {
         "name": "KELLER BENVENUTTI KIM, LLP",
@@ -4096,7 +4150,9 @@
       {
         "name": "WOOD MATE CORPORATION",
         "date": "2015-08-04",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201510160200262617"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201510160200262617",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
@@ -4507,7 +4563,9 @@
       {
         "name": "THE ISRAEL COLLECTION",
         "date": "2007-12-03",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28931532460"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28931532460",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "User-supplied business classification"
       }
     ]
   },
