@@ -11,16 +11,19 @@ const clean=value=>String(value??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,c=>
 const joined=values=>[...new Set(values||[])].filter(Boolean).sort().map(clean).join('; ');
 export function donorSheet(groups,config,key){
  const headers=['Donor / organization','Total donated (USD)','Sector(s)','Employer(s)','Reported employer(s)','Reported occupation(s)','Reported donor name(s)','Business identity','Parent / related organization','Research scope','Research evidence','Research sources','Receipt count','First receipt','Last receipt',...config.map(c=>c.name+' (USD)'),'Sector group','Sector basis','Researched sector','Research sector basis','Relationship to sector','Ideological / philanthropic profile','Sector research evidence','Sector: first-hand view','Sector: incl. household view'];
+ if(key==='indirect')headers.push('Employers found in other FEC filings');
  const rows=groups.map(g=>{
   const identities=[...g.businessResearch.values()],research=identities.filter(i=>i.research),dates=g.records.map(r=>r.date).filter(Boolean).sort();
-  return [clean(g.name),g.amount/100,joined(g.sectors),joined(g.employers),joined(g.reportedEmployers),joined(g.occupations),joined(g.reportedNames),
+  const row=[clean(g.name),g.amount/100,joined(g.sectors),joined(g.employers),joined(g.reportedEmployers),joined(g.occupations),joined(g.reportedNames),
    identities.map(i=>clean(i.name)).join('\n'),
    joined(research.map(i=>i.research.parent)),
    research.map(i=>clean(i.name)+': '+clean(i.research.scope)).join('\n'),
    research.map(i=>clean(i.name)+': '+clean(i.research.evidence)).join('\n'),
    joined(research.flatMap(i=>i.research.sources||[])),g.records.length,dates[0]||'',dates.at(-1)||'',...config.map(c=>(g.committees.get(c.key)||0)/100),clean(g.classification?.group),clean(g.classification?.basis),clean(g.classification?.researchedSector),clean(g.classification?.researchBasis),clean(g.classification?.relationship),clean(g.classification?.profile),clean(g.classification?.evidence),clean(g.classification?.firstHand||joined(g.sectors)),clean(g.classification?.household||joined(g.sectors))];
+  if(key==='indirect')row.push((g.filingEmployers||[]).map(e=>clean([e.name,e.sector||'Sector research pending',e.date,e.filing,e.sectorSource].filter(Boolean).join(' · '))).join('\n'));
+  return row;
  });
- return {key,name:tableNames[key],headers,rows,moneyColumns:[1,...config.map((_,i)=>15+i)],widths:[38,22,34,40,40,34,40,52,40,55,80,72,16,18,18,...config.map(()=>26),36,48,40,24,80,80,80,40,40],totalCents:groups.reduce((n,g)=>n+g.amount,0),donors:groups.length,receiptCount:groups.reduce((n,g)=>n+g.records.length,0)};
+ return {key,name:tableNames[key],headers,rows,moneyColumns:[1,...config.map((_,i)=>15+i)],widths:[38,22,34,40,40,34,40,52,40,55,80,72,16,18,18,...config.map(()=>26),36,48,40,24,80,80,80,40,40,...(key==='indirect'?[95]:[])],totalCents:groups.reduce((n,g)=>n+g.amount,0),donors:groups.length,receiptCount:groups.reduce((n,g)=>n+g.records.length,0)};
 }
 export function csvText(sheet){
  const numeric=new Set(sheet.moneyColumns),cell=(value,column)=>{

@@ -63,7 +63,19 @@ def build():
     donors,taxonomy=read_sources()
     supplement=json.loads((SOURCE/'receipt-details.json').read_text())
     assert supplement['schema']==1
-    source_paths=sorted(SOURCE.glob('*.csv'))+[SOURCE/'donor-sectors-researched.xlsx',SOURCE/'receipt-details.json']
+    filing_research_path=SOURCE/'filing-employer-research.json'
+    donor_index={d['id']:d for network in donors.values() for d in network}
+    for entry in json.loads(filing_research_path.read_text()):
+        donor=donor_index[entry['donorId']]
+        businesses=entry['businesses']
+        assert donor['table']=='indirect' and 'filingEmployers' not in donor and businesses,entry['donorId']
+        for business in businesses:
+            assert business['name'].strip() and re.fullmatch(r'\d{4}-\d{2}-\d{2}',business['date']),business
+            assert re.fullmatch(r'https://docquery\.fec\.gov/cgi-bin/fecimg/\?\d{11,20}',business['filing']),business
+            if 'sector' in business:
+                assert business['sector'] in taxonomy and business['sectorBasis'],business
+        donor['filingEmployers']=businesses
+    source_paths=sorted(SOURCE.glob('*.csv'))+[SOURCE/'donor-sectors-researched.xlsx',SOURCE/'receipt-details.json',filing_research_path]
     sources={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in source_paths}
     version=hashlib.sha256(json.dumps(sources,sort_keys=True).encode()).hexdigest()[:16]
     runtime={'schema':1,'version':version,'sources':sources,'networks':{}}

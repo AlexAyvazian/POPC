@@ -7,7 +7,7 @@ export function groupDonors(records){
   if(r.memo||!['individual','organization'].includes(r.type)||r.category==='other')continue;
   if(!Number.isSafeInteger(r.amount))throw Error('Invalid contribution amount');
   const identity=identifyName(r),displayName=r.donorName||r.name,name=normalize(displayName),key=JSON.stringify([r.type,name||'unreported-'+index]);
-  if(!groups.has(key))groups.set(key,{key,name:displayName||'Not reported',reportedNames:new Set(),reportedEmployers:new Set(),businessResearch:new Map(),type:r.type,classification:sectorAssignmentForRecord(r),amount:0,employers:new Set(),occupations:new Set(),sectors:new Set(),committees:new Map(),records:[]});
+  if(!groups.has(key))groups.set(key,{key,name:displayName||'Not reported',reportedNames:new Set(),reportedEmployers:new Set(),businessResearch:new Map(),type:r.type,classification:sectorAssignmentForRecord(r),filingEmployers:r.filingEmployers||[],amount:0,employers:new Set(),occupations:new Set(),sectors:new Set(),committees:new Map(),records:[]});
   const g=groups.get(key);g.amount+=r.amount;g.reportedNames.add(r.name||'Not reported');
   if(r.employer){g.reportedEmployers.add(normalize(r.employer));g.employers.add(identity.name);}
   if(!identity.personal)g.businessResearch.set(identity.reported,identity);

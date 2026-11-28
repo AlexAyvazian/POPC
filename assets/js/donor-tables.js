@@ -21,6 +21,13 @@ function researchDetails(group){
   return `<div><p><strong>${esc(identity.name)}</strong></p><p>${esc(r.scope||'')}</p>${r.parent?`<p>Parent company: ${esc(r.parent)}</p>`:''}<p>${esc(r.evidence||'')}</p><p>${sources.map((url,i)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Source ${i+1}</a>`).join(' · ')}</p></div>`;
  }).join('')+'</details>';
 }
+function filingEmployers(group){
+ if(!group.filingEmployers.length)return '';
+ const entries=group.filingEmployers.map(({name,sector,date,filing,sectorSource})=>
+  `<div><strong>${esc(name)}</strong><small>${esc(sector||'Sector research pending')} · <a href="${esc(filing)}" target="_blank" rel="noopener noreferrer">FEC filing · ${esc(date)}</a>${sectorSource?` · <a href="${esc(sectorSource)}" target="_blank" rel="noopener noreferrer">Sector source</a>`:''}</small></div>`
+ );
+ return `<details open class="donor-business-research"><summary>Employers found in other FEC filings</summary>${entries.join('')}</details>`;
+}
 function sectorDetails(group){
  const c=group.classification,sector=list(group.sectors),parent=c?.group||sectorGroups[sector]||'',label=`<strong>${esc(displaySector(sector))}</strong>${parent&&!sameName(parent,sector)&&!sector.startsWith('No sector:')?`<small>${esc(parent)}</small>`:''}`;
  if(!c?.researchedSector)return label;
@@ -42,7 +49,7 @@ function receiptDetails(group,config){
 }
 function table(host,key,title,description,groups,config){
  const section=document.createElement('section');section.className='donor-table-section';section.dataset.donorGroup=key;
- section.innerHTML=`<h2>${title}</h2><p>${description}</p><p class="donor-table-total">${groups.length.toLocaleString()} donors · <strong>${money(sum(groups))}</strong></p><label class="donor-search">Search this table <input type="search" placeholder="Name, employer, sector…"></label><div data-donor-visuals></div><div class="jvf-table-wrap"><table class="jvf-table"><thead><tr><th scope="col">${key==='organizations'?'PAC / organization':'Individual donor'}</th>${key==='organizations'?'':'<th scope="col">Reported employer(s)</th>'}<th scope="col">Total donated</th><th scope="col">Committees &amp; receipts</th></tr></thead><tbody></tbody></table></div><div class="donor-table-pagination"><button type="button" data-prev>Previous</button><span role="status"></span><button type="button" data-next>Next</button></div>`;
+ section.innerHTML=`<h2>${title}</h2><p>${description}</p><p class="donor-table-total">${groups.length.toLocaleString()} donors · <strong>${money(sum(groups))}</strong></p><label class="donor-search">Search this table <input type="search" placeholder="Name, employer, sector…"></label><div data-donor-visuals></div><div class="jvf-table-wrap"><table class="jvf-table"><thead><tr><th scope="col">${key==='organizations'?'PAC / organization':'Individual donor'}</th>${key==='organizations'?'':'<th scope="col">Employers</th>'}<th scope="col">Total donated</th><th scope="col">Committees &amp; receipts</th></tr></thead><tbody></tbody></table></div><div class="donor-table-pagination"><button type="button" data-prev>Previous</button><span role="status"></span><button type="button" data-next>Next</button></div>`;
  if(!host.dataset.committee){
   const downloads=document.createElement('p');downloads.className='donor-downloads';
   const network=host.dataset.network==='schumer'?'schumer':'jeffries';
@@ -52,7 +59,7 @@ function table(host,key,title,description,groups,config){
  const input=section.querySelector('input'),body=section.querySelector('tbody'),prev=section.querySelector('[data-prev]'),next=section.querySelector('[data-next]'),status=section.querySelector('[role=status]');let page=0,visualQuery=null;
  const visuals=mountDonorVisuals(section.querySelector('[data-donor-visuals]'));
  function draw(){
-  const q=input.value.trim().toUpperCase(),matched=groups.filter(g=>!q||[g.name,list(g.employers),list(g.occupations),list(g.sectors),g.classification?.group||'',list(g.reportedNames),list(g.reportedEmployers),...[...g.businessResearch.values()].map(i=>i.research?.parent||'')].join(' ').toUpperCase().includes(q));
+  const q=input.value.trim().toUpperCase(),matched=groups.filter(g=>!q||[g.name,list(g.employers),list(g.occupations),list(g.sectors),g.classification?.group||'',list(g.reportedNames),list(g.reportedEmployers),...g.filingEmployers.flatMap(e=>[e.name,e.sector]),...[...g.businessResearch.values()].map(i=>i.research?.parent||'')].join(' ').toUpperCase().includes(q));
   if(q!==visualQuery){visualQuery=q;visuals.update(matched);}
   const filtered=[...matched].sort((a,b)=>primarySector(a).localeCompare(primarySector(b))||b.amount-a.amount||a.name.localeCompare(b.name));
   body.replaceChildren();let lastSector=null;
@@ -63,7 +70,7 @@ function table(host,key,title,description,groups,config){
    const names=aliases.length?`<details class="donor-reported-names"><summary>Reported names</summary><p>${esc(aliases.join('; '))}</p></details>`:'';
    const employerAliases=[...g.reportedEmployers].filter(n=>![...g.employers].some(e=>sameName(n,e)));
    const row=document.createElement('tr');row.dataset.donorRow='';
-   row.innerHTML=`<td><strong class="donor-name">${esc(g.name)}</strong>${key==='organizations'?researchDetails(g):`<small class="donor-occupation">${esc(list(g.occupations))}</small>`}${names}</td>${key==='organizations'?'':`<td>${esc(list(g.employers))}${employerAliases.length?`<details><summary>Reported employer names</summary><p>${esc(employerAliases.join('; '))}</p></details>`:''}${researchDetails(g)}</td>`}<td class="jvf-money"><strong>${money(g.amount)}</strong></td><td><span class="donor-committee-count">${g.committees.size} ${g.committees.size===1?'committee':'committees'}</span></td>`;
+   row.innerHTML=`<td><strong class="donor-name">${esc(g.name)}</strong>${key==='organizations'?researchDetails(g):`<small class="donor-occupation">${esc(list(g.occupations))}</small>`}${names}</td>${key==='organizations'?'':`<td>${esc(list(g.employers))}${filingEmployers(g)}${employerAliases.length?`<details><summary>Reported employer names</summary><p>${esc(employerAliases.join('; '))}</p></details>`:''}${researchDetails(g)}</td>`}<td class="jvf-money"><strong>${money(g.amount)}</strong></td><td><span class="donor-committee-count">${g.committees.size} ${g.committees.size===1?'committee':'committees'}</span></td>`;
    for(const [i,cell]of [...row.children].entries())cell.dataset.label=section.querySelectorAll('th')[i].textContent;
    row.lastElementChild.append(receiptDetails(g,config));body.append(row);
   }

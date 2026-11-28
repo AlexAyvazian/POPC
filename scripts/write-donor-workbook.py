@@ -17,6 +17,7 @@ HEADER_FONT = Font(name="SF Pro Text", size=11, bold=True, color="FF443421")
 BODY_FONT = Font(name="SF Pro Text", size=11, color="FF24211D")
 HEADER_FILL = PatternFill("solid", fgColor="FFF3EAD9")
 ALIGN = Alignment(vertical="top")
+WRAPPED = Alignment(vertical="top", wrap_text=True)
 HEADER_ALIGN = Alignment(vertical="center", wrap_text=True)
 NS = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
@@ -45,6 +46,8 @@ def add_sheet(workbook, spec):
                 cell.data_type = "s"
             cell.font = HEADER_FONT if index == 0 else BODY_FONT
             cell.alignment = HEADER_ALIGN if index == 0 else ALIGN
+            if index > 0 and spec["headers"][col] == "Employers found in other FEC filings" and value:
+                cell.alignment = WRAPPED
             if index == 0:
                 cell.fill = HEADER_FILL
             elif col in money:

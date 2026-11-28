@@ -72,7 +72,7 @@ export function networkData(network){
     const d=r.donor?index.get(r.donor):null;
     if(kind==='direct'&&!d)throw Error('Receipt has no ClaudeFiles donor');
     const classification=d?.classification||null,sector=classification?masterSectorForRecord({classification}):'';
-    return {...r,employer:r.type==='individual'?(r.employer||'NOT REPORTED'):r.employer,occupation:r.type==='individual'?(r.occupation||'NOT REPORTED'):r.occupation,network,committee:c.key,donorName:d?.name||r.name,classification,identity:businesses.get(r.business)||null,sector,memo:kind==='memo'};
+    return {...r,employer:r.type==='individual'?(r.employer||'NOT REPORTED'):r.employer,occupation:r.type==='individual'?(r.occupation||'NOT REPORTED'):r.occupation,network,committee:c.key,donorName:d?.name||r.name,filingEmployers:d?.filingEmployers,classification,identity:businesses.get(r.business)||null,sector,memo:kind==='memo'};
    });
    if(kind==='direct'&&(records.length!==c.individualCount+c.organizationCount||records.reduce((n,r)=>n+r.amount,0)!==c.individual+c.organization))throw Error('Committee reconciliation failed: '+c.name);
    if(kind==='memo'&&records.length!==c.memos)throw Error('Memo reconciliation failed: '+c.name);

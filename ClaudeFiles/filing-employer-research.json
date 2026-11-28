@@ -1,0 +1,4527 @@
+[
+  {
+    "donorId": "jeffries|indirect|ALANDER, ROSS",
+    "businesses": [
+      {
+        "name": "ALANDER CONSULTING",
+        "date": "2020-07-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008209266448156",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://mediate.com/mediator-profile/Ross-Alander/"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|ATCHERSON, OLIVIA",
+    "businesses": [
+      {
+        "name": "FLENZO LC",
+        "date": "2026-02-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862348740"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BAILEY, JOHN",
+    "businesses": [
+      {
+        "name": "BAILEY KENNEDY LLP",
+        "date": "2025-09-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607239894421349",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "UNITED AIRLINES, INC",
+        "date": "2008-10-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11953079888",
+        "sector": "Airlines",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BALDWIN, WALTER",
+    "businesses": [
+      {
+        "name": "AMERICAN OFFICE SYSTEMS, INC",
+        "date": "2018-10-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201812279143680604",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BEGLEY, LOUIS",
+    "businesses": [
+      {
+        "name": "DEBEVOISE & PLIMPTON",
+        "date": "2004-03-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971235047",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BERLINER, BONNIE",
+    "businesses": [
+      {
+        "name": "COLDWELL BANKER",
+        "date": "2020-04-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202005209239357825",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Existing POPC sector data"
+      },
+      {
+        "name": "WILLIAM RAVEIS REAL ESTATE",
+        "date": "2008-10-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28020663787",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BOYNTON, SUSAN",
+    "businesses": [
+      {
+        "name": "MIDLAND CABINET COMPANY, INC",
+        "date": "2026-06-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875630775",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BRAGG, TOMMY",
+    "businesses": [
+      {
+        "name": "COURIER PRINTING",
+        "date": "1998-02-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?98032970722",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|BRIGHT, KEVIN",
+    "businesses": [
+      {
+        "name": "KEVIN BRIGHT PRODUCTIONS, INC.",
+        "date": "2024-07-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159688102662",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|CAMPBELL, RICHARD",
+    "businesses": [
+      {
+        "name": "L&D CHEMICALS",
+        "date": "2025-11-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202603309856915302",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "LOOS AND DILWORTH, INC.",
+        "date": "2016-06-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201702099047717990",
+        "sector": "Oil, Gas & Fuels",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://sourcetool.com/profile_page.php?BIN=1000175189"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|CHACKER, EDWARD",
+    "businesses": [
+      {
+        "name": "1731 SPRING GARDEN ASSOCIATES LP",
+        "date": "2025-12-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607019874295948"
+      },
+      {
+        "name": "GAY CHACKER & MITTIN, P.C.",
+        "date": "2019-07-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201910159163890244",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|CHEEVERS, KATHLEEN",
+    "businesses": [
+      {
+        "name": "CHEEVERS & CO.",
+        "date": "2024-06-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159660734289",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|COELHO, TONY",
+    "businesses": [
+      {
+        "name": "SERVICE CORPORATION INTERNATIONAL",
+        "date": "2016-07-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201610190200473346",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|CSORBA, AMY",
+    "businesses": [
+      {
+        "name": "INTEGRATED PHYSICIANS",
+        "date": "2005-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25980675158",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|CURTIS, RICHARD",
+    "businesses": [
+      {
+        "name": "RICHARD CURTIS & ASSOCIATES",
+        "date": "2024-10-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202506189762312942"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|DALTON, DANIEL",
+    "businesses": [
+      {
+        "name": "DALTON INSURANCE AGENCYLLC",
+        "date": "2006-03-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26940142485",
+        "sector": "Insurance Agents, Brokers & Advisors",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "NATIONAL ENERGY PARTNERS",
+        "date": "2018-05-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201805249113327530",
+        "sector": "Clean Energy & Solar",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://novitiumenergy.com/national-energy-partners-rebrand-press-release/"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|DONNELLY, MARJORIE",
+    "businesses": [
+      {
+        "name": "FRENKEL BENEFITS, LLC",
+        "date": "2009-01-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?29993468520",
+        "sector": "Insurance Agents, Brokers & Advisors",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|DUNLOP, STEPHEN",
+    "businesses": [
+      {
+        "name": "ST FRANCIS MEDICAL GROUP",
+        "date": "2025-05-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610239945177983",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|ELLIS, SYDNEY",
+    "businesses": [
+      {
+        "name": "ALLIED UNIVERSAL SECURITY",
+        "date": "2025-12-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202606099870512607",
+        "sector": "Security Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|EPNER, PAUL",
+    "businesses": [
+      {
+        "name": "ABBOTT LABORATORIES",
+        "date": "2008-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11972493951",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|EPSTEIN, BARBARA",
+    "businesses": [
+      {
+        "name": "EPPCO ENTERPRISES INC",
+        "date": "2025-09-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875380302"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|FABER, IRVING",
+    "businesses": [
+      {
+        "name": "HONIGMAN LLP",
+        "date": "2024-09-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159685716035",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|FALK, JOSEPH",
+    "businesses": [
+      {
+        "name": "AKERMAN LLP",
+        "date": "2026-06-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202609229908385920",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "IRIAN MORTGAGE SERVICES",
+        "date": "2010-04-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10930954130",
+        "sector": "Mortgage & Title",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "METROPOLITAN MORTGAGE COMPANY",
+        "date": "2000-05-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20035791525",
+        "sector": "Mortgage & Title",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|FANT, JANA",
+    "businesses": [
+      {
+        "name": "NEW PROCESS STEEL",
+        "date": "2021-02-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202107299452149117",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|FREY, PETER",
+    "businesses": [
+      {
+        "name": "JP MORGAN",
+        "date": "2002-07-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?22991633147",
+        "sector": "Banking",
+        "sectorBasis": "Existing POPC sector data"
+      },
+      {
+        "name": "THE ROHATYN GROUP",
+        "date": "2016-06-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201610260200576007",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "TRG MANAGEMENT",
+        "date": "2004-11-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971086050",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|GABBERT, MARTHA",
+    "businesses": [
+      {
+        "name": "ROOM & BOARD INC.",
+        "date": "2019-06-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201908139162849955",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "ROOM & BOARD PROPERTIES",
+        "date": "2019-06-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202010159295074249",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|GIDLOW, CATHERINE",
+    "businesses": [
+      {
+        "name": "BEARDEN, BRECKENRIDGE & GIDLOW",
+        "date": "2021-01-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202106039448782904",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "BEARDEN, BRECKENRIDGE, MATTERN",
+        "date": "2018-08-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201810159124790863",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|GRIFFIN, PATRICK",
+    "businesses": [
+      {
+        "name": "GRIFFIN WILLIAMS",
+        "date": "2016-09-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201610139032430415",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|GRIMALDI, KAREN",
+    "businesses": [
+      {
+        "name": "BAYADA HOME HEALTH CARE",
+        "date": "2025-02-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202503209754318966",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|GROVER, JOHN E.",
+    "businesses": [
+      {
+        "name": "COLDWELL BANKER",
+        "date": "2012-09-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13943683325",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|GURMAN, GERRI",
+    "businesses": [
+      {
+        "name": "TAI CHI ANIMAL FROLICS LLC",
+        "date": "2026-04-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875971613",
+        "sector": "Hospitality, Gaming & Sports",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.ywcanwil.org/wp-content/uploads/2018/04/Spring-Training-Calendar-FY-18-FINAL-4.6.18.pdf"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HART, MARJORIE",
+    "businesses": [
+      {
+        "name": "EXXON",
+        "date": "2019-07-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202001319185911892",
+        "sector": "Oil, Gas & Fuels",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HATSOPOULOS, DAPHNE",
+    "businesses": [
+      {
+        "name": "THERMO ELECTRON CORPORATION",
+        "date": "2001-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?21020110685",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HAWN, VAN ZANDT",
+    "businesses": [
+      {
+        "name": "GOLDNER HAWN JOHNSON",
+        "date": "2025-11-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159890130569",
+        "sector": "Private Equity & Venture Capital",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "HUNTER STREET",
+        "date": "2025-08-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202510159791602993",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.hunterst.com/hunter-street"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HENNESSY, CHRIS",
+    "businesses": [
+      {
+        "name": "SPOTIFY",
+        "date": "2023-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202307149582634393",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HERRICK, JOHN",
+    "businesses": [
+      {
+        "name": "BROWNSTEIN HYATT FARBER SCHRECK LLP",
+        "date": "2010-09-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10991323022",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HIPP, JANE",
+    "businesses": [
+      {
+        "name": "AMERICAN DEFENSE INTERNATIONAL",
+        "date": "2004-03-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?24962050770",
+        "sector": "Lobbying & Public Affairs",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HIRAOKA, JOHN",
+    "businesses": [
+      {
+        "name": "HIRAOKA, W & R, LLC",
+        "date": "2026-09-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916248307"
+      },
+      {
+        "name": "SABA SOFTWARE, INC.",
+        "date": "2017-12-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201801319091280833",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HOLLADAY, JOHN",
+    "businesses": [
+      {
+        "name": "MARKET STREET SERVICES, INC",
+        "date": "2025-08-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202509199790175124",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.linkedin.com/company/market-street-services-inc"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HONDA, NORIKO",
+    "businesses": [
+      {
+        "name": "CAPITAL GROUP",
+        "date": "2023-10-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202508159789483741",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Existing POPC sector data"
+      },
+      {
+        "name": "WORLDSEC CORPORATE FINANCE LTD.",
+        "date": "2012-10-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12020984671",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HOROWITZ RATNER, ILANA",
+    "businesses": [
+      {
+        "name": "INTEGRATED VISIONS",
+        "date": "2022-06-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202208299528278381",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://lawyers.findlaw.com/ohio/cleveland/2874547_1/"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HOROWITZ, MICHAEL",
+    "businesses": [
+      {
+        "name": "SELECTIVE GROUP",
+        "date": "1994-11-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?94020320798",
+        "sector": "Property & Casualty Insurance",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "TRICAP HOLDINGS",
+        "date": "2020-10-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202104159443512108"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|HUTCHISON, FRED",
+    "businesses": [
+      {
+        "name": "DONOHUE & SABO",
+        "date": "2026-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610229941700040",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "DONOHUE SABO AND HUTTNER,LLP",
+        "date": "2016-11-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201612130200790578",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "DONOHUE SABO VARLEY & HUTTNER, LLP",
+        "date": "2024-06-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159661116737",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|JACOBS, ROBERT",
+    "businesses": [
+      {
+        "name": "BELKIN BUNDEN WENIG & GOLDMAN LLP",
+        "date": "1998-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?98033360302",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|JOHNSON, DEBRA",
+    "businesses": [
+      {
+        "name": "IDEAL PLASTIC SURGERY",
+        "date": "2026-09-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610179916168272",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "THE PLASTIC SURGERY CENTER",
+        "date": "2024-11-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202412049720204581",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|JOHNSON, KEITH",
+    "businesses": [
+      {
+        "name": "NIGHT FLIGHT FARM",
+        "date": "2026-06-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159890562840",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|JOHNSTON, JIM",
+    "businesses": [
+      {
+        "name": "MOTHER LODE HOLDING COMPANY",
+        "date": "2026-09-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908834876",
+        "sector": "Mortgage & Title",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|JONES, DEREK",
+    "businesses": [
+      {
+        "name": "CORNERSTONE EQUITY",
+        "date": "1998-08-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?98020202666",
+        "sector": "Private Equity & Venture Capital",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201707/full/day1/00-05-Presenter-Bios-Discussion-of-Alt-Private-Equity-Business-Models.pdf"
+      },
+      {
+        "name": "CREDIT SUISSE",
+        "date": "2012-11-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12940858514",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "GROSVENOR CAPITAL",
+        "date": "2016-04-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201607159020602620",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KELLER, CAREN",
+    "businesses": [
+      {
+        "name": "SERCEL-GRC CORP.",
+        "date": "2023-05-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582361977",
+        "sector": "Oil, Gas & Fuels",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KELLER, LAURA",
+    "businesses": [
+      {
+        "name": "STITES & HARBISON",
+        "date": "2022-04-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202303169579271831",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KENNEDY, ANDREW",
+    "businesses": [
+      {
+        "name": "KENNEDY LAND COMPANY LLC",
+        "date": "2023-05-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582361984",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "LAWN LOVE",
+        "date": "2024-03-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159627882107",
+        "sector": "Facilities & Environmental Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KILEY, ROGER",
+    "businesses": [
+      {
+        "name": "MAYER BROWN",
+        "date": "2008-12-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?29990943191",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "MAYER BROWN ROWE & MAW",
+        "date": "2008-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28020692610",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "ROGER J KILEY JR P.C.",
+        "date": "2020-10-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202010229333016490",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KIPPER, BARBARA",
+    "businesses": [
+      {
+        "name": "CHAS LEVY CIRCULATING",
+        "date": "2016-09-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071222445",
+        "sector": "Freight, Rail & Logistics",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.encyclopedia.chicagohistory.org/pages/2750.html"
+      },
+      {
+        "name": "CHAS. LEVY COMPANY LLC",
+        "date": "2011-12-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12951665000",
+        "sector": "Freight, Rail & Logistics",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.encyclopedia.chicagohistory.org/pages/2750.html"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KNOWLES, ROBERT",
+    "businesses": [
+      {
+        "name": "PFIZER",
+        "date": "2022-03-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496515260",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KOHNSTAMM, ABBY",
+    "businesses": [
+      {
+        "name": "IBM",
+        "date": "2010-06-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10020483722",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "PITNEY BOWES",
+        "date": "2016-10-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201610280200630877",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|KRAMER, ROBERT",
+    "businesses": [
+      {
+        "name": "OFF ROAD CAPITAL MANAGEMENT LLC",
+        "date": "2022-05-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207159521614226",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LANGMORE, JOHN",
+    "businesses": [
+      {
+        "name": "RUBICON GENOMICS, INC.",
+        "date": "2012-10-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13943855806",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LENAHAN, MARY ELLEN",
+    "businesses": [
+      {
+        "name": "AEGIS INSURANCE SERVICES, INC.",
+        "date": "2020-10-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202012049356081403",
+        "sector": "Insurance Agents, Brokers & Advisors",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LONG, JAMES",
+    "businesses": [
+      {
+        "name": "LONG & HOLDER, LLP",
+        "date": "2018-09-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201810219128959668",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LOOBY, MARVELENE",
+    "businesses": [
+      {
+        "name": "SOUTHEAST PROPERTIES",
+        "date": "2004-05-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971264465",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LORENZ, KATHERINE",
+    "businesses": [
+      {
+        "name": "BANK OF AMERICA",
+        "date": "1997-04-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?97020073201",
+        "sector": "Banking",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LOVE, REGINALD",
+    "businesses": [
+      {
+        "name": "APOLLO GLOBAL MANAGEMENT",
+        "date": "2026-06-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159890729158",
+        "sector": "Private Equity & Venture Capital",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "RON TRANSATLANTIC ADVISORS",
+        "date": "2016-10-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071193068",
+        "sector": "Diversified Holding Companies",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.sec.gov/Archives/edgar/data/1779128/000114036126014530/ny20060135x1_def14a.htm"
+      },
+      {
+        "name": "TRANSATLANTIC HOLDINGS",
+        "date": "2016-03-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201604190200127414",
+        "sector": "Property & Casualty Insurance",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.transre.com/wp-content/uploads/2026/03/OL_58477_2.pdf"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LOW, STEPHANIE",
+    "businesses": [
+      {
+        "name": "STEPHANIE LOW ARTISTS, INC.",
+        "date": "2024-11-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202504159755868780",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|LOWE, MICHAEL",
+    "businesses": [
+      {
+        "name": "BELL ATLANTIC",
+        "date": "2000-05-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20020202920",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "BELL ATLANTIC NSI",
+        "date": "1992-08-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92037801145",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "NEW COLUMBIA DISTILLERS LLC",
+        "date": "2024-08-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159687736467",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "VERIZON COMMUNICATIONS",
+        "date": "2011-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13942616138",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|MARINO, ROBERT",
+    "businesses": [
+      {
+        "name": "RFM DEVELOPMENT",
+        "date": "2016-01-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201602199008495336"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|MCRAE, ROBERT",
+    "businesses": [
+      {
+        "name": "GOLDEN & MCRAE PC",
+        "date": "2008-02-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28931456561",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|MIDDLETON, JOHN",
+    "businesses": [
+      {
+        "name": "REPAY, INC.",
+        "date": "2021-07-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202203149493800645",
+        "sector": "Consumer Finance & Payments",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|MOHRMAN, WILLIAM",
+    "businesses": [
+      {
+        "name": "BRAZOS WINDOW & DOOR",
+        "date": "2025-07-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202508209789635163",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.brazosdoor.com/"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|MORGAN, SARA",
+    "businesses": [
+      {
+        "name": "VINSON & ELKINS LLP",
+        "date": "2005-05-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971366452",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|NEUFELD, RAY",
+    "businesses": [
+      {
+        "name": "RAY'S WRAP INC DBA JILLSON & ROBERTS",
+        "date": "2020-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202010229335439445",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|NORBERG, DEBORAH",
+    "businesses": [
+      {
+        "name": "IBM",
+        "date": "2011-09-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12971207775",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|ORLEY, MARCIE",
+    "businesses": [
+      {
+        "name": "REAL ESTATE INTERESTS INC",
+        "date": "2020-07-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007239260806982",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|PEDLEY, ELIZABETH",
+    "businesses": [
+      {
+        "name": "ECP MASSAGE",
+        "date": "2025-12-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202601319808245001",
+        "sector": "Healthcare (type not specified)",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|PLEVA, ANTHONY",
+    "businesses": [
+      {
+        "name": "LOCKHEED MARTIN",
+        "date": "2025-12-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202603159844047282",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|RASE, NANCY",
+    "businesses": [
+      {
+        "name": "NANCY RASE CONSULTING SERVICES LLC",
+        "date": "2024-07-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159685816052",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|REES, LEANNE",
+    "businesses": [
+      {
+        "name": "BMG MANAGEMENT GROUP",
+        "date": "2022-10-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202212089557173371",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "LEANNE REES LEESBURG LLC",
+        "date": "2020-06-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007159245026868",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://leannerees.com/performances.html"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|RENDELL, EDWARD",
+    "businesses": [
+      {
+        "name": "BALLARD SPAHR LLP",
+        "date": "2026-03-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862566562",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Existing POPC sector data"
+      },
+      {
+        "name": "EDWARD G. RENDELL LLC",
+        "date": "2026-09-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915661795",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|RENTZ, JOEL",
+    "businesses": [
+      {
+        "name": "AIRGAS SOUTH",
+        "date": "2011-12-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12952260279",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "COMPUTACENTER",
+        "date": "2026-09-10",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915423671",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "TRI-TECH",
+        "date": "2009-07-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10990102076",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.santilli-foundation.org/docs/Santilli-43.pdf"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|RHILEY, CRAIG",
+    "businesses": [
+      {
+        "name": "FLIGHTSAFETY INTERNATIONAL",
+        "date": "2026-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921404385",
+        "sector": "Airlines",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|ROBINSON, BARRETT",
+    "businesses": [
+      {
+        "name": "APPLE, INC.",
+        "date": "2026-09-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915416288",
+        "sector": "Technology",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|ROBINSON, TIMOTHY",
+    "businesses": [
+      {
+        "name": "TIBER CREEK GROUP",
+        "date": "2025-09-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202510159791589496",
+        "sector": "Lobbying & Public Affairs",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|RODGERS, JAMES",
+    "businesses": [
+      {
+        "name": "CYBERKNIFE PHYSICS",
+        "date": "2014-12-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?15950112802",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "RADAMERICA",
+        "date": "2026-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610229942225042",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|ROGERS, NANCY",
+    "businesses": [
+      {
+        "name": "LAZARUS BREWING",
+        "date": "2022-10-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202310089597418839",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|RUEBUSCH, RONALD",
+    "businesses": [
+      {
+        "name": "AVAGO TECHNOLOGIES",
+        "date": "2020-11-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207089517889090",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SARAP, ANDREA",
+    "businesses": [
+      {
+        "name": "GILEAD",
+        "date": "2025-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202603159844716406",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SCHMIDT, ANTHONY",
+    "businesses": [
+      {
+        "name": "NEW FRONTIERS LLC",
+        "date": "2014-09-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978370764"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SCHMIDT, TONY",
+    "businesses": [
+      {
+        "name": "NEW FRONTIERS LLC",
+        "date": "2016-08-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209031575062"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SCHRAYER, LYNN",
+    "businesses": [
+      {
+        "name": "ASSOCIATED AGENCIES",
+        "date": "2001-11-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?22990278211",
+        "sector": "Insurance Agents, Brokers & Advisors",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://docquery.fec.gov/pdf/982/202410159698149982/202410159698149982.pdf"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SCHULMAN, MARJORIE",
+    "businesses": [
+      {
+        "name": "NEW YORK LIFE INSURANCE CO",
+        "date": "2026-09-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159916027894",
+        "sector": "Life, Annuity & Benefits Insurance",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SIE, JOHN J",
+    "businesses": [
+      {
+        "name": "AJS VENTURES LLC",
+        "date": "2020-04-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007029244240510"
+      },
+      {
+        "name": "STARZ ENCORE GROUP LLC",
+        "date": "2011-06-10",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12020420418",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "STARZ ENTERTAINMENT GROUP LLC",
+        "date": "2025-10-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862595091",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SILVER, ANNE HAWTHORNE",
+    "businesses": [
+      {
+        "name": "BLUE DOOR INC",
+        "date": "2020-02-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008079261282284"
+      },
+      {
+        "name": "KELLER BENVENUTTI KIM, LLP",
+        "date": "2024-03-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202505089760350410",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SNOWDEN, COURTNEY",
+    "businesses": [
+      {
+        "name": "THE BLUEPRINT STRATEGY GROUP",
+        "date": "2026-02-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202602209834825334",
+        "sector": "Lobbying & Public Affairs",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "THE RABEN GROUP",
+        "date": "2014-06-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14941891143",
+        "sector": "Lobbying & Public Affairs",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SOLOMONT, ALAN",
+    "businesses": [
+      {
+        "name": "ADS MANAGEMENT INC",
+        "date": "2003-01-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25980441042",
+        "sector": "Healthcare (type not specified)",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "SOLOMONT BAILIS VENTURES",
+        "date": "2026-05-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159916055261",
+        "sector": "Private Equity & Venture Capital",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SPECTOR, WARREN",
+    "businesses": [
+      {
+        "name": "BEAR STEARNS & CO. INC.",
+        "date": "2007-06-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?27020281356",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|SPINELLI, ANGELO",
+    "businesses": [
+      {
+        "name": "NELLI LLC",
+        "date": "2019-04-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201907149150596293",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|STARKER, BOND",
+    "businesses": [
+      {
+        "name": "STARKER FORESTS, INC.",
+        "date": "2025-11-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202512209793691677",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|STILLMAN, ROBERT",
+    "businesses": [
+      {
+        "name": "FERTILITY SPACE CONSULTANTS, LLC",
+        "date": "2023-02-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202304159580655185",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "SHADY GROVE FERTILITY CENTER",
+        "date": "2014-10-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14952540887",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|TEBBET, SALLY",
+    "businesses": [
+      {
+        "name": "BSTRONG, LLC",
+        "date": "2024-12-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202501319752320452"
+      },
+      {
+        "name": "CURVES",
+        "date": "2008-09-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11972507893",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|TEETER, ALLEN",
+    "businesses": [
+      {
+        "name": "CHT, LLC",
+        "date": "2019-08-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201911209165722257"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|THOMPSON, HM",
+    "businesses": [
+      {
+        "name": "THE HOME DEPOT",
+        "date": "2022-11-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319619256955",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|THORPE, ALLEN",
+    "businesses": [
+      {
+        "name": "HELLMAN & FRIEDMAN LLC",
+        "date": "2026-07-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202608069899381861",
+        "sector": "Private Equity & Venture Capital",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|TRENT, DWIGHT",
+    "businesses": [
+      {
+        "name": "ANHEUSER-BUSCH COS",
+        "date": "2000-01-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20035300192",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|TRUNDY, ARLEEN",
+    "businesses": [
+      {
+        "name": "ARLEEN TRUNDY CAP LLC",
+        "date": "2025-06-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202507159763395194",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "REZNICK GROUP",
+        "date": "2010-09-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10020811434",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|VRADENBURG, GEORGE",
+    "businesses": [
+      {
+        "name": "AMERICA ONLINE",
+        "date": "2020-01-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202002209187026289",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "AOL TIME WARNER",
+        "date": "2018-10-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201907129150572845",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WALLACE, MARGARET",
+    "businesses": [
+      {
+        "name": "PENROCK HOLDINGS",
+        "date": "2026-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875606981"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WALTERS, ROBERT",
+    "businesses": [
+      {
+        "name": "ROCKET COS.",
+        "date": "2025-07-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202510159791522614",
+        "sector": "Mortgage & Title",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "ROCKET MORTGAGE",
+        "date": "2025-07-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202601319795369142",
+        "sector": "Mortgage & Title",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WANG, JIN",
+    "businesses": [
+      {
+        "name": "STEWARD PARTNERS",
+        "date": "2026-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875899454",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WEIS, STEWART",
+    "businesses": [
+      {
+        "name": "MONTANA ACE HARDWARE",
+        "date": "2025-11-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202601219794097537",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WILLIAMS, GERALD",
+    "businesses": [
+      {
+        "name": "AMERICAN NAME SERVICES",
+        "date": "2016-05-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201610149032457456",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.visualvisitor.com/companies/64167/american_name_services"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WILLIAMSON, GLORIA",
+    "businesses": [
+      {
+        "name": "WILLIAMSON LAW FIRM",
+        "date": "2004-02-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?24990995830",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|WOLFE, CATHERINE",
+    "businesses": [
+      {
+        "name": "BECHTEL CORPORATION",
+        "date": "2022-10-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202212089547614550",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "jeffries|indirect|YIFRU, NAHOME",
+    "businesses": [
+      {
+        "name": "A+ HYBRID BATTERIES LLC",
+        "date": "2023-07-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319600713320",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ALLEN, JOHN R.",
+    "businesses": [
+      {
+        "name": "TMI INCORPORATED",
+        "date": "2024-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249719168402",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ARON, DENNIS",
+    "businesses": [
+      {
+        "name": "ARON FINANCIAL ADVISORS, LTD.",
+        "date": "2010-10-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11930544038",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "HARRIS NESBITT",
+        "date": "2004-07-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971300709",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|AUGER, RAYMOND",
+    "businesses": [
+      {
+        "name": "LAUREL LIQUORS, INC.",
+        "date": "2022-03-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207089518253395",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "TEC LIQUORS, INC.",
+        "date": "2022-03-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202205319514504347",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|AUGUSTAT, EDWIN",
+    "businesses": [
+      {
+        "name": "EYEWORKS GROUP",
+        "date": "2026-07-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202608069899401713",
+        "sector": "Nurses, PAs, Dental & Allied Health Professionals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BABCOCK, HENRY D. JR",
+    "businesses": [
+      {
+        "name": "TRAIN BABCOCK ADVISORS LLC",
+        "date": "2006-03-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26960126098",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "TRAIN, SMITH COUNSEL",
+        "date": "1991-11-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92020013396"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BAGLEY, CHARLES M. JR",
+    "businesses": [
+      {
+        "name": "AMAZON.COM INC",
+        "date": "2022-04-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207159521626156",
+        "sector": "Technology",
+        "sectorBasis": "Existing POPC sector data"
+      },
+      {
+        "name": "NORTHWEST CANCER CENTER",
+        "date": "1998-05-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?98033320203",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BAIER, ROSELYN E.",
+    "businesses": [
+      {
+        "name": "MY MATH TEACHER LLC",
+        "date": "2026-09-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159916023784",
+        "sector": "Education",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BAILEY, RICHARD D.",
+    "businesses": [
+      {
+        "name": "GXO LOGISTICS",
+        "date": "2024-04-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202405209646166470",
+        "sector": "Freight, Rail & Logistics",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BALL, JAMES W.",
+    "businesses": [
+      {
+        "name": "FAST CASH INC.",
+        "date": "2007-06-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?27931201132",
+        "sector": "Consumer Finance & Payments",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BARANCO, LYNN",
+    "businesses": [
+      {
+        "name": "BARANCO & ASSOCIATES",
+        "date": "2008-06-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28991462364",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BARDOLF, CAROL B.",
+    "businesses": [
+      {
+        "name": "DIFRANCESCO, BATEMAN",
+        "date": "2012-10-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13963697504",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BARNES, ARTHUR H.",
+    "businesses": [
+      {
+        "name": "HIP HEALTH PLAN OF NY",
+        "date": "2000-07-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?21020041128",
+        "sector": "Health Insurance",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BAUM, LEWIS",
+    "businesses": [
+      {
+        "name": "SUNGARD COMPUTER SERVICES",
+        "date": "2012-11-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12021152775",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "SUNGARD DATA SYSTEM",
+        "date": "2004-09-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?24991261216",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BAUMGARTNER, RICHARD A.",
+    "businesses": [
+      {
+        "name": "AGILENT TECHNOLOGIES",
+        "date": "2012-09-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13960108819",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "AVAGO TECHNOLOGIES",
+        "date": "2025-02-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202503209754318303",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "HEWLETT-PACKARD",
+        "date": "2006-05-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26960417008",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BECKER, BARBARA J.",
+    "businesses": [
+      {
+        "name": "BECKER & HICKEY S.C.",
+        "date": "2005-11-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26960060022",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "BECKER & SCHULZ",
+        "date": "1992-10-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92020292525"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BELDING, DAVID H.",
+    "businesses": [
+      {
+        "name": "BELDING FINANCIAL RESOURCES",
+        "date": "2000-04-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20035791912",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://adviserinfo.sec.gov/firm/summary/107461"
+      },
+      {
+        "name": "SAGE HARBOR ADVISORS INC.",
+        "date": "2015-07-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708149070326280",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BERNICK, KATHRYNE L.",
+    "businesses": [
+      {
+        "name": "PACIFIC TELESIS GROUP",
+        "date": "1998-05-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?98033370194",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BERTRAND, ROBERT",
+    "businesses": [
+      {
+        "name": "CONCORD SERVICING CORPORATION",
+        "date": "2022-02-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204269502473231",
+        "sector": "Consumer Finance & Payments",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BLEA, FRANK",
+    "businesses": [
+      {
+        "name": "BRADBURY STAMM CONSTRUCTION",
+        "date": "2026-09-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610199916218818",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BOOHAR, JUDY",
+    "businesses": [
+      {
+        "name": "DR. LISA K. BOOHAR & ASSOCIATES",
+        "date": "2008-09-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28933461385",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BRATT, CAROL",
+    "businesses": [
+      {
+        "name": "LAW OFFICES OF CAROL BRATT",
+        "date": "2026-09-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914685558",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "REDMOND COUNSELING SERVICES PLLC",
+        "date": "2023-03-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202307299584146218",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BRINBERG, SIMEON",
+    "businesses": [
+      {
+        "name": "BACHNER, TALLY & MANTELL",
+        "date": "1983-05-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?83032181149",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "GOULD INVESTORS LP",
+        "date": "2023-12-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319619274151",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BROWN, STUART H.",
+    "businesses": [
+      {
+        "name": "CHEVRON CHEMICAL",
+        "date": "1999-07-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?99034823475",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|BURKE, MICHAEL",
+    "businesses": [
+      {
+        "name": "FAST CARS LTD.",
+        "date": "2026-01-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159857248703",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.fastcarsltd.com/"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CAHILL, GERALD",
+    "businesses": [
+      {
+        "name": "CALFOX, INC.",
+        "date": "2021-09-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202110159467448276",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CASTLEMAN, WILLIAM",
+    "businesses": [
+      {
+        "name": "HORIZON KINETICS LLC",
+        "date": "2026-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916468871",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CHAMPION, RONALD",
+    "businesses": [
+      {
+        "name": "CHAMPION ORTHODONTICS",
+        "date": "2025-07-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202508209789621418",
+        "sector": "Nurses, PAs, Dental & Allied Health Professionals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CHATTEN-BROWN, JAN",
+    "businesses": [
+      {
+        "name": "CHATTEN-BROWN & CARSTENS",
+        "date": "2022-10-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202307319585110149",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CLINE, KATHLEEN A.",
+    "businesses": [
+      {
+        "name": "SCHREIBER FOODS",
+        "date": "2026-08-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202609189904373261",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CLOUGHERTY, JEAN",
+    "businesses": [
+      {
+        "name": "VITAL IMAGES",
+        "date": "2026-03-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159863085783",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|COLEMAN, MICHAEL",
+    "businesses": [
+      {
+        "name": "SEAGULL LANE ASSET MANAGEMENT, LLC",
+        "date": "2024-11-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202505089760742504",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|COLSON, BARBARA",
+    "businesses": [
+      {
+        "name": "JOHN HANCOCK",
+        "date": "2014-11-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201507239000389674",
+        "sector": "Life, Annuity & Benefits Insurance",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CONE, RITA B.",
+    "businesses": [
+      {
+        "name": "RITA BOONE CONE ENTERPRISES INC",
+        "date": "2021-05-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202106189449453145"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|COOKE, REBECCA",
+    "businesses": [
+      {
+        "name": "LAKE AUSTIN ASTHMA & ALLERGY",
+        "date": "2022-03-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496665466",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|COUPE, ANITA",
+    "businesses": [
+      {
+        "name": "VERRILL & DANA",
+        "date": "2008-08-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28020541289",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CRAWFORD, ROY",
+    "businesses": [
+      {
+        "name": "UT-BATTELLE, LLC",
+        "date": "2012-02-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12950682906",
+        "sector": "Nonprofit & Philanthropy",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.ut-battelle.org/about/"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CRONIN, MOLLY S.",
+    "businesses": [
+      {
+        "name": "EMBERLY MENTAL HEALTH & WELLNESS",
+        "date": "2026-09-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909638619",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CROWELL, JOHN",
+    "businesses": [
+      {
+        "name": "AMERICAN METAL FAB, INC.",
+        "date": "2020-10-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202101079398285303",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CURTIS, STEPHEN",
+    "businesses": [
+      {
+        "name": "CROSS BORDER ANALYTICS, INC",
+        "date": "2025-12-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309795148245",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "XBA INC",
+        "date": "2026-05-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202606209870862138"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|CUTLER, MARGO",
+    "businesses": [
+      {
+        "name": "MARGO CUTLER, LTD.",
+        "date": "2025-09-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202510159791040126",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DAY, JOHN",
+    "businesses": [
+      {
+        "name": "ESRI",
+        "date": "2024-10-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202504299758162082",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DERINGER, DOROTHY",
+    "businesses": [
+      {
+        "name": "HEWLETT-PACKARD",
+        "date": "2024-03-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202406079648909656",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "JAMES H BARTON CONSULTING LLC",
+        "date": "2024-04-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202405209648584496",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DICKERSON, LEE",
+    "businesses": [
+      {
+        "name": "EMPRISE INVESTMENTS INC.",
+        "date": "2024-05-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202406139648982159"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DICKMANN, THOMAS",
+    "businesses": [
+      {
+        "name": "FREDERIC R HARRIS INC",
+        "date": "1992-03-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92037463018",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "PRC ENGINEERING",
+        "date": "1986-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?86020410582",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DONOGHUE, COLLETTE",
+    "businesses": [
+      {
+        "name": "DONOGHUE & ASSOCIATES",
+        "date": "2022-10-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202212089557183181",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DUKAT, JOHN",
+    "businesses": [
+      {
+        "name": "PG & E",
+        "date": "2021-02-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202103209441680679",
+        "sector": "Electric Utilities & Power",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|DUNCAN, STEVEN",
+    "businesses": [
+      {
+        "name": "TOSCO OIL REFINERY",
+        "date": "2013-03-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13961970574",
+        "sector": "Oil, Gas & Fuels",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ECKSTEIN, DAVID",
+    "businesses": [
+      {
+        "name": "BASF CORP.",
+        "date": "2026-09-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916470533",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ELSASS, DANIEL",
+    "businesses": [
+      {
+        "name": "ELASS EXECUTIVE ENTERPRISES INC.",
+        "date": "2024-05-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159653736064"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ENGEL, DAVID",
+    "businesses": [
+      {
+        "name": "BINGHAM DANA & GOULD",
+        "date": "1999-04-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?99034681476",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "BINGHAM MCCUTCHEN",
+        "date": "2013-09-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14960013937",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ERNSBERGER, WES",
+    "businesses": [
+      {
+        "name": "IBM",
+        "date": "2025-12-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202603249856810878",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|EVANS, ANN",
+    "businesses": [
+      {
+        "name": "HERSCHENSOHN LAW PLLC",
+        "date": "2026-05-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875714800",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "LOCKHEED MARTIN",
+        "date": "2026-06-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202608279903424643",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|EVERITT, LAURIE",
+    "businesses": [
+      {
+        "name": "NOLAN EVERITT DESIGNS",
+        "date": "2024-01-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159633177651"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|EVERITT, LAURIE B.",
+    "businesses": [
+      {
+        "name": "NOLAN EVERITT DESIGNS",
+        "date": "2024-01-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202404159633177651"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FAILLA, MICHAEL",
+    "businesses": [
+      {
+        "name": "CLEAN CONVERSION TECHNOLOGIES, INC.",
+        "date": "2014-06-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020621943"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FIELDS, JOHN R.",
+    "businesses": [
+      {
+        "name": "FIELDS AUTO GROUP",
+        "date": "2021-12-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202201289475283527",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "FIELDS BMW INC",
+        "date": "1994-01-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?94038844026",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "M.E. FIELDS, INC.",
+        "date": "2012-09-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13940710325",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FINK, DAVID",
+    "businesses": [
+      {
+        "name": "DAVID FINK ATTORNEY AT LAW",
+        "date": "2020-09-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202010159294386846",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FINKELSTEIN, ANDREA",
+    "businesses": [
+      {
+        "name": "SONY BMG",
+        "date": "2008-09-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11972537870",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "SONY MUSIC",
+        "date": "2024-10-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059722746883",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FLAMER, CECIL",
+    "businesses": [
+      {
+        "name": "BROWN CAPITAL MANAGEMENT",
+        "date": "2026-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610229941479248",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FONDARAS, ANTONIA K.",
+    "businesses": [
+      {
+        "name": "CAPLIN & DRYSDALE",
+        "date": "1986-02-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?86020110390",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FOX, DAVID S.",
+    "businesses": [
+      {
+        "name": "GRIPPO & ELDEN LLC",
+        "date": "2023-08-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202401039599948047",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FRIEND, KAY",
+    "businesses": [
+      {
+        "name": "PASSION LAW FIRM",
+        "date": "2020-01-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202002209187047074",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FRY, GEORGE",
+    "businesses": [
+      {
+        "name": "WALKER FRY RANCH",
+        "date": "2021-03-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202107309452360163",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|FRYMIRE, RICHARD",
+    "businesses": [
+      {
+        "name": "FRYMIRE EVANS PEYTON",
+        "date": "2001-10-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?22020103222",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.taylorcevans.com/"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GAMSE, ROY",
+    "businesses": [
+      {
+        "name": "IMAGINE SCHOOLS",
+        "date": "2016-08-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209030995812",
+        "sector": "Education",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "MCI",
+        "date": "1992-10-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92038091066",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GARY, RICHARD",
+    "businesses": [
+      {
+        "name": "THE GARY GROUP",
+        "date": "2026-03-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202608109899434797",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.lisnic.com/business-profile/the-gary-group"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GATES, CHARLES",
+    "businesses": [
+      {
+        "name": "ALTECH ENERGY",
+        "date": "1998-10-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?98020241613",
+        "sector": "Energy (type not specified)",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "RENEWAIRE, LLC",
+        "date": "2026-08-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610219925373783",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GERTMENIAN, MEG",
+    "businesses": [
+      {
+        "name": "GA GERTMANIAN & SONS",
+        "date": "2010-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11990193758",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GOLDBERG, BRUCE",
+    "businesses": [
+      {
+        "name": "SMART MODULAR TECHNOLOGIES",
+        "date": "2026-07-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904284803",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GOLDFARB, NEAL",
+    "businesses": [
+      {
+        "name": "BUTZEL LONG PC",
+        "date": "2026-05-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875971611",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|GRANDBERG, JAMES",
+    "businesses": [
+      {
+        "name": "BREWSTER WALLPAPER COMPANY",
+        "date": "2020-04-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007089244376276",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.brewsterwallcovering.com/brewster-wallpaper"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HAAS, JAMES",
+    "businesses": [
+      {
+        "name": "SUMMIT POLYMERS, INC",
+        "date": "2020-12-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202104079443131475",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HADLEY, DIANA",
+    "businesses": [
+      {
+        "name": "LONG & LEVIT LLP",
+        "date": "2026-03-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159863080325",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HALLORAN, MARY",
+    "businesses": [
+      {
+        "name": "ARAMARK",
+        "date": "2010-09-10",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10020760166",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "FULL LIFE PRODUCTS",
+        "date": "2016-11-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201612150200803651"
+      },
+      {
+        "name": "NABISCO",
+        "date": "2001-05-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?21990146580",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HANAUER, PETER",
+    "businesses": [
+      {
+        "name": "BANCROFT WHITNEY",
+        "date": "2008-10-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?29933636130",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://catcher.sandiego.edu/items/usdlaw/research_instruction_trends.pdf"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HANSON, PAUL A.",
+    "businesses": [
+      {
+        "name": "HARVEY VOGEL MFG.",
+        "date": "2016-02-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201603209010131057",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HARDIN, VIC",
+    "businesses": [
+      {
+        "name": "DOW CHEMICAL",
+        "date": "2021-12-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202203149493944861",
+        "sector": "Mining, Metals & Chemicals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HAUGHN, RONALD L.",
+    "businesses": [
+      {
+        "name": "HOME CHOICE PARTNERS",
+        "date": "2026-03-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610239945187735",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HAYS, GAYLEEN",
+    "businesses": [
+      {
+        "name": "HAYS ENTERPRISES",
+        "date": "2026-09-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921454054"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HECKEL, HARRY",
+    "businesses": [
+      {
+        "name": "DELTA AIRLINES",
+        "date": "2022-02-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202206079514748447",
+        "sector": "Airlines",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HERZ, ANDREW",
+    "businesses": [
+      {
+        "name": "PATTERSON BELKNAP WEBB & TYLER LLP",
+        "date": "2022-06-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202208299528277857",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HESSELGESSER, JOE",
+    "businesses": [
+      {
+        "name": "CENTRAL BANK",
+        "date": "2004-08-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?24962897199",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HOWD, SHERRY",
+    "businesses": [
+      {
+        "name": "HEWLETT-PACKARD",
+        "date": "2004-03-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971243609",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HULBERT, NEIL",
+    "businesses": [
+      {
+        "name": "ALSTON HUNT FLOYD & ING",
+        "date": "2025-09-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202510209791933654",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HULME, ANTHONY M.",
+    "businesses": [
+      {
+        "name": "HULMES SWEENEY PIANO",
+        "date": "2023-09-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202310159598398520",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|HUSMANN, DAVID",
+    "businesses": [
+      {
+        "name": "HUSMANN PIANO SERVICE",
+        "date": "2026-09-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916473580",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|IMRAY, ARLENE M",
+    "businesses": [
+      {
+        "name": "K&B TRANSPORTATION",
+        "date": "2024-09-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410209702725395",
+        "sector": "Freight, Rail & Logistics",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|IVES, RICHARD O.",
+    "businesses": [
+      {
+        "name": "CROSS COUNTRY HEALTHCARE INC.",
+        "date": "2006-08-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26950505792",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|JACKSON, JENNIFER",
+    "businesses": [
+      {
+        "name": "RENARD ENTERPRISES, LLC",
+        "date": "2020-10-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202012049355374990",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|JENNERJOHN, MARK",
+    "businesses": [
+      {
+        "name": "APPLETON PAPERS",
+        "date": "2020-07-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008209266436225",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|JONES, TIMOTHY",
+    "businesses": [
+      {
+        "name": "THUNDERBIRD TREESCAPES",
+        "date": "2026-04-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202605189866980695",
+        "sector": "Facilities & Environmental Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|JUDMAN, MARK",
+    "businesses": [
+      {
+        "name": "COLGATE-PALMOLIVE COMPANY",
+        "date": "2022-01-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202202209491855893",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KATZ, ROBERT",
+    "businesses": [
+      {
+        "name": "THE GOLDMAN SACHS GROUP, INC.",
+        "date": "2020-05-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007159249845400",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KATZ, ROBERT J",
+    "businesses": [
+      {
+        "name": "THE GOLDMAN SACHS GROUP, INC.",
+        "date": "2020-05-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007159249845400",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KATZ, STEVEN",
+    "businesses": [
+      {
+        "name": "KATZ GOLDEN ROSENMAN LLP",
+        "date": "2016-09-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201610209033346847",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KATZEN, DAVID",
+    "businesses": [
+      {
+        "name": "KATZEN & SCHURICHT",
+        "date": "2024-02-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202403209627334134",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KAYSER, CYNTHIA",
+    "businesses": [
+      {
+        "name": "GARCIA AND ASSOCIATES",
+        "date": "2024-04-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202406279652525143",
+        "sector": "Facilities & Environmental Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://dhs.lakecountyca.gov/DocumentCenter/View/13703/ADOBEISFinal?bidId="
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KINGSTON, WILLIAM J. JR",
+    "businesses": [
+      {
+        "name": "THE HARTFORD",
+        "date": "2010-08-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10992507210",
+        "sector": "Property & Casualty Insurance",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KNOX, JOHN",
+    "businesses": [
+      {
+        "name": "COMMUNITY RESOURCES INC",
+        "date": "2003-06-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?23991344650"
+      },
+      {
+        "name": "JOHN M. KNOX & ASSOCIATES, INC.",
+        "date": "2023-02-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202304279581301579",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KOHN, BEVERLY",
+    "businesses": [
+      {
+        "name": "CC INDUSTRIES LLC DBA CORVETTE CENTRAL",
+        "date": "2013-12-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14940281412",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KREITHEN, SYLVIA M.",
+    "businesses": [
+      {
+        "name": "KREITHEN BARON CARPEY",
+        "date": "2026-05-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610239945195352",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KRESEK, ROBERT",
+    "businesses": [
+      {
+        "name": "FFN CORPORATION",
+        "date": "2020-02-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496634936"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|KUEHLER, ROBERT C",
+    "businesses": [
+      {
+        "name": "KPMG LLP",
+        "date": "2015-01-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?15020106191",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LANG, LAURENCE",
+    "businesses": [
+      {
+        "name": "LAURENCE A. LANG, MD, INC.",
+        "date": "2026-09-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209917830451",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LAWSON, WILLIAM",
+    "businesses": [
+      {
+        "name": "DOBBS MANAGEMENT SERVICE, LLC",
+        "date": "2010-05-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10990914102"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LEE, KARYL",
+    "businesses": [
+      {
+        "name": "WHITE ENGINEERING ASSOCIATES",
+        "date": "2018-09-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201907159150669151",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LERMAN, JEAN F.",
+    "businesses": [
+      {
+        "name": "GRENADIER REALTY CORP",
+        "date": "2000-10-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20020372306",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LEVAN, SUZANNE",
+    "businesses": [
+      {
+        "name": "PHILIP MORRIS COMPANIES INC.",
+        "date": "2005-04-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971423168",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "PHILIP MORRIS USA",
+        "date": "2001-01-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?21990126060",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LEWIS, ROBERT",
+    "businesses": [
+      {
+        "name": "AMSTED RAIL",
+        "date": "2017-06-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201802279095612226",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LIAO, MICHELLE",
+    "businesses": [
+      {
+        "name": "LIAO COLLECTION",
+        "date": "2020-06-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202103059440190187",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://localvintagestores.com/pennsylvania/philadelphia/store/liao-collection-asian-antiques/"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LOPEZ, LOUIS R.",
+    "businesses": [
+      {
+        "name": "TEXAS ONCOLOGY PA",
+        "date": "2026-07-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159916030390",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LOVELL, STEPHEN",
+    "businesses": [
+      {
+        "name": "LOVELL SAFETY",
+        "date": "2021-11-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202201319486152542",
+        "sector": "Insurance Agents, Brokers & Advisors",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|LUNDSTROM, JON",
+    "businesses": [
+      {
+        "name": "CROWN BAKERY",
+        "date": "2004-03-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?24961642089",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MAJMUDAR, KIRAN H",
+    "businesses": [
+      {
+        "name": "J & D LABORATORIES",
+        "date": "2004-07-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?24971901538",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MARSTON, MICHAEL",
+    "businesses": [
+      {
+        "name": "RONART INDUSTRIES INC",
+        "date": "2026-09-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916475969"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MARTIN, CHRYS",
+    "businesses": [
+      {
+        "name": "DAVIS WRIGHT TREMAINE LLP",
+        "date": "2020-09-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202012039339988470",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MATESICH, JOHN C. III",
+    "businesses": [
+      {
+        "name": "MATESICH DISTRIBUTING CO",
+        "date": "2025-09-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202510159791559893",
+        "sector": "Alcohol, Beverage & Tobacco",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://nbwa.org/certified-distributors-companies/"
+      },
+      {
+        "name": "TRILLIUM VISION CARE",
+        "date": "2026-04-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604239866687288",
+        "sector": "Nurses, PAs, Dental & Allied Health Professionals",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MATTHEWS, JOHN",
+    "businesses": [
+      {
+        "name": "CORDILLERAN COMPLIANCE SERVICES INC.",
+        "date": "2004-05-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971264950",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MCLAUGHLIN, JAMES",
+    "businesses": [
+      {
+        "name": "AMERLUX GLOBAL LIGHTING SOLUTIONS",
+        "date": "2016-10-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201702149049475191",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "RAB LIGHTING",
+        "date": "2025-10-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202603159843052218",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MCNEIL, FRANK",
+    "businesses": [
+      {
+        "name": "SORENSEN PHARMACEAUTICAL",
+        "date": "1999-09-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20990132619",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MEADE, ANNE",
+    "businesses": [
+      {
+        "name": "BURLINGTON VETERINARY HOSPITAL",
+        "date": "2020-10-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202010229336394242",
+        "sector": "Healthcare (type not specified)",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://pitbullregistry.com/massachusetts%20veterinarians.htm"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MEMMOTT, JAMES V.",
+    "businesses": [
+      {
+        "name": "BELCAN",
+        "date": "2014-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201507239000375186",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MERCHANT, EDWARD",
+    "businesses": [
+      {
+        "name": "HEALTHCARE PARTNERS",
+        "date": "2013-06-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978280546",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MEYERS, MARIE L.",
+    "businesses": [
+      {
+        "name": "SLOWEY MANAGEMENT",
+        "date": "2026-01-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159857488725",
+        "sector": "Hospitality, Gaming & Sports",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.sloweymanagement.com/our-team"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MILLER, SAMUEL",
+    "businesses": [
+      {
+        "name": "LAUNDERLAND-CAL WASH",
+        "date": "2018-10-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201811289133860515",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MILLER, STEPHEN",
+    "businesses": [
+      {
+        "name": "ALTRES",
+        "date": "2022-08-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202209209528653825",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.altres.com/staffing/faq/"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MILLER, VIRGINIA M.",
+    "businesses": [
+      {
+        "name": "HERFF JONES INC.",
+        "date": "2014-07-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14942371801",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "MASHED O RANCH",
+        "date": "2024-10-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059739416637",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MONK, LARRY W.",
+    "businesses": [
+      {
+        "name": "ROBERTS TECHNICAL SERVICES",
+        "date": "2016-09-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071224929"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|MOSIER, RICHARD",
+    "businesses": [
+      {
+        "name": "RCB BANK",
+        "date": "2022-06-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207109518347252",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "ROBSON PROPERTIES",
+        "date": "2020-10-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202104159443505432",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|NASH, SHIRLEY",
+    "businesses": [
+      {
+        "name": "KENSEY NASH CORPORATION",
+        "date": "2009-05-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?29992580919",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|NEAL, MARY",
+    "businesses": [
+      {
+        "name": "WRITING WORKS",
+        "date": "2020-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202103089440322853",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|NEUMANN, PETER C.",
+    "businesses": [
+      {
+        "name": "PETER CHASE NEUMANN, PC",
+        "date": "2021-09-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496865155",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|NICKERSON, MARTINUS H.",
+    "businesses": [
+      {
+        "name": "ELIZABETH NICKERSON LLC",
+        "date": "2025-02-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202505239761711973"
+      },
+      {
+        "name": "M H NICKERSON BUSINESS SERVICES",
+        "date": "2025-07-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202602279837868651",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|NOLAND, MICHAEL C.",
+    "businesses": [
+      {
+        "name": "VALENCE DISCOVERY",
+        "date": "2022-10-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202301039574269559",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|O'BRIEN, MICHAEL",
+    "businesses": [
+      {
+        "name": "JONES LANG LASALLE INC",
+        "date": "2026-08-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159916027114",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|O'DONNELL, BARRIE",
+    "businesses": [
+      {
+        "name": "JOHNSON & JOHNSON",
+        "date": "2006-11-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?27990223579",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|O'NEILL, SUZANNE",
+    "businesses": [
+      {
+        "name": "MAIN STREET SHOE REPAIR",
+        "date": "2021-05-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202107309456937555",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ONAN, THOMAS",
+    "businesses": [
+      {
+        "name": "ABBOTT LABORATORIES",
+        "date": "2016-07-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071265040",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ONAN, THOMAS A.",
+    "businesses": [
+      {
+        "name": "ABBOTT LABORATORIES",
+        "date": "2016-07-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201708319071265040",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|OSBORNE, RICHARD",
+    "businesses": [
+      {
+        "name": "DUKE ENERGY BUSINESS SERVICES",
+        "date": "2012-04-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12952475404",
+        "sector": "Electric Utilities & Power",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "DUKE ENERGY CORP",
+        "date": "2026-04-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202609169904245662",
+        "sector": "Electric Utilities & Power",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PAINE, MICHAEL H.",
+    "businesses": [
+      {
+        "name": "ANIMAS SURGICAL HOSPITAL",
+        "date": "2026-04-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202609169904245681",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PATRICE, STEPHEN",
+    "businesses": [
+      {
+        "name": "21ST CENTURY ONCOLOGY INC.",
+        "date": "2013-06-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13941479585",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PENN, TRAVIS",
+    "businesses": [
+      {
+        "name": "WILLOW POND LODGE & LAKE HOUSE",
+        "date": "2020-05-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202006209244049713",
+        "sector": "Hospitality, Gaming & Sports",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PETTIGREW, RICHARD A.",
+    "businesses": [
+      {
+        "name": "ARKY FREED & PARTNERS",
+        "date": "1980-02-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?80031100259",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "MORGAN LEWIS & BOCKIUS LLP",
+        "date": "2013-12-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14960001448",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PEYTON, THEODORE S.",
+    "businesses": [
+      {
+        "name": "GLOBAL PROSYS",
+        "date": "2026-06-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875821671"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PLOTCH, YVETTE G.",
+    "businesses": [
+      {
+        "name": "WALTER PLOTCH ASSOCIATES",
+        "date": "2004-06-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971288598"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|POLLOCK, LINDA",
+    "businesses": [
+      {
+        "name": "COLDWELL BANKER",
+        "date": "2018-09-21",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201901319145377980",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PRESTON, BARBARA L.",
+    "businesses": [
+      {
+        "name": "BRAGMAN & CO",
+        "date": "2020-08-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202009209275582195"
+      },
+      {
+        "name": "COLDWELL BANKER",
+        "date": "2024-09-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159689171157",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|PRESTONE, MATTHEW",
+    "businesses": [
+      {
+        "name": "KOCH INT'L. MUSIC",
+        "date": "2000-02-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20990076364",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|RAKOSKY, RICHARD R.",
+    "businesses": [
+      {
+        "name": "DEMPSEY UNIFORM",
+        "date": "2022-06-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207159521598676",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|RAYNER, KATHARINE J.",
+    "businesses": [
+      {
+        "name": "BIRCH LEAF MANAGEMENT LLC",
+        "date": "2025-03-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914565124"
+      },
+      {
+        "name": "ROSS THALER & TULLY",
+        "date": "2002-05-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?22020391630"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|RECKMAN, ROBERT",
+    "businesses": [
+      {
+        "name": "CONSTRUCT ASSOCIATES",
+        "date": "1991-05-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?91014290307",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|REDMOND, RALPH I. III",
+    "businesses": [
+      {
+        "name": "INDIANA OUTDOOR LIGHTING",
+        "date": "2017-11-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201804129107453075",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "RALPH & ARCHIE INC.",
+        "date": "2020-07-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008209266443575"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|REGO, ANTHONY",
+    "businesses": [
+      {
+        "name": "GIANT EAGLE INC.",
+        "date": "2009-06-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?29020224009",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "RINI REGOS STOP-N-SHOP",
+        "date": "1992-05-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92014542273",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ROBERTS, WILLIAM H.",
+    "businesses": [
+      {
+        "name": "FOSS MARITIME COMPANY",
+        "date": "2020-07-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202012039337640129",
+        "sector": "Freight, Rail & Logistics",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "ROBERTS MARITIME SYSTEMS LLC",
+        "date": "2012-09-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14970038410",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.kobelt.com/where-to-buy/find-a-partner/search-results"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ROGERS, JAMES",
+    "businesses": [
+      {
+        "name": "APPLIED MATERIALS",
+        "date": "2026-10-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610229942229027",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ROGERS, SANDRA B.",
+    "businesses": [
+      {
+        "name": "PRESCOTT VALLEY PET CLINIC",
+        "date": "2020-06-10",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007159244651906",
+        "sector": "Healthcare (type not specified)",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://azvma.site-ym.com/members/?id=54327894"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ROSE, CHARLES",
+    "businesses": [
+      {
+        "name": "BAE SYSTEMS",
+        "date": "2025-12-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309795165614",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ROTHBARTH, JEAN",
+    "businesses": [
+      {
+        "name": "DELOITTE TOUCHE TOHMATSU SERVICES",
+        "date": "2012-10-17",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13943912693",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|RYCHCIK, TIM",
+    "businesses": [
+      {
+        "name": "MARSHALL & STERLING",
+        "date": "2017-06-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201707149066653456",
+        "sector": "Insurance Agents, Brokers & Advisors",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SADOWSKI, ROBERT",
+    "businesses": [
+      {
+        "name": "CARE FIRST BLUE CROSS",
+        "date": "2026-09-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916479539",
+        "sector": "Health Insurance",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SAFDIE, MICHAL",
+    "businesses": [
+      {
+        "name": "SAFDIE ARCHITECTS, LLC",
+        "date": "2016-08-15",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201611239037242260",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SAMET, NORMAN",
+    "businesses": [
+      {
+        "name": "SAMET CORP",
+        "date": "2014-09-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020871086",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SAMSON, HUGH",
+    "businesses": [
+      {
+        "name": "CONLON SAMSON & CONLON",
+        "date": "2005-04-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971088742",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "WARE, SAMSON, CONLON & CONLON",
+        "date": "1990-08-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?90020150573",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SANDERS, JOHN JR",
+    "businesses": [
+      {
+        "name": "WILD BLUE ENTERTAINMENT",
+        "date": "2014-06-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020950968",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SCHMIDT, ANTHONY",
+    "businesses": [
+      {
+        "name": "NEW FRONTIERS LLC",
+        "date": "2014-09-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14978370764"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SCHMIDT, TONY",
+    "businesses": [
+      {
+        "name": "NEW FRONTIERS LLC",
+        "date": "2016-08-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201609209031575062"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SCHUBACH, HENRY",
+    "businesses": [
+      {
+        "name": "SCHUBACH AVIATION",
+        "date": "2023-12-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319619286701",
+        "sector": "Airlines",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SCOTT, GARY",
+    "businesses": [
+      {
+        "name": "CHEATHAM STATE BANK",
+        "date": "2008-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?29020460172",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "FIRST AMERICAN NATIONAL BANK",
+        "date": "1999-11-29",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?20990029017",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "PRIMETRUST BANK",
+        "date": "2021-02-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202103199441627669",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SCOTT, STEPHEN L.",
+    "businesses": [
+      {
+        "name": "SUNNYVALE FORD",
+        "date": "2020-09-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202012149380007947",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SEEMANN, WILLIAM",
+    "businesses": [
+      {
+        "name": "SEEMANN COMPOSITES INC",
+        "date": "2022-04-27",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207149518434079",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Carderock/Dept%2060%20FY17%20Industry%20Day%20FINAL.pdf"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SHIELDS, JOYCE L.",
+    "businesses": [
+      {
+        "name": "HAY GROUP",
+        "date": "2022-04-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202205209512609336",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SIDEMAN, JEWEL T.",
+    "businesses": [
+      {
+        "name": "CH2M HILL",
+        "date": "2019-05-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201907159150810339",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SILVER, ANNE",
+    "businesses": [
+      {
+        "name": "BLUE DOOR INC",
+        "date": "2020-02-02",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202008079261282284"
+      },
+      {
+        "name": "KELLER BENVENUTTI KIM, LLP",
+        "date": "2024-03-01",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202505089760350410",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SIMPSON, MICHAEL A.",
+    "businesses": [
+      {
+        "name": "MELLON FINANCIAL CORP.",
+        "date": "2019-03-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201911189165547059",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "THE BANK OF NEW YORK MELLON",
+        "date": "2025-07-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309794845165",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SIMPSON, SHARON",
+    "businesses": [
+      {
+        "name": "BARCLAY SIMPSON FINE ARTS",
+        "date": "1992-09-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?95030054241",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "SIMPSON MFG. CO.",
+        "date": "2012-01-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12971378923",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "SIMPSON STRONG-TIE CO, INC",
+        "date": "2015-04-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?15951423186",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SPARKS, BARBARA",
+    "businesses": [
+      {
+        "name": "CEPHALON, INC",
+        "date": "2008-10-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28020753243",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|STANTON, GERARD",
+    "businesses": [
+      {
+        "name": "LMG HOLDINGS, INC.",
+        "date": "2014-03-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020294178"
+      },
+      {
+        "name": "WOOD MATE CORPORATION",
+        "date": "2015-08-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201510160200262617"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|STEPHENSON, JOAN",
+    "businesses": [
+      {
+        "name": "IBM",
+        "date": "2026-07-08",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921342454",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|STEWART, TONY",
+    "businesses": [
+      {
+        "name": "RIVCOM INC.",
+        "date": "2004-03-09",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971251776"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|STILLMAN, LAURA",
+    "businesses": [
+      {
+        "name": "LES TROIS PETITS COCHONS",
+        "date": "2016-10-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201711039085569951",
+        "sector": "Agriculture & Food",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|STOKES, MARION",
+    "businesses": [
+      {
+        "name": "STOKES CARMICHAEL & ERNST LLP",
+        "date": "2026-01-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862348306",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "STOKES LAZARUS",
+        "date": "2014-10-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14021441880",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|STRAITON, EDWARD",
+    "businesses": [
+      {
+        "name": "VERITUDE",
+        "date": "2024-07-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159685777187",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.linkedin.com/company/veritude"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SUMLAR, DONALD R.",
+    "businesses": [
+      {
+        "name": "BOEING CO",
+        "date": "2026-06-22",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202609169904263936",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SWAN, TERRELL",
+    "businesses": [
+      {
+        "name": "CATSTUDIO",
+        "date": "2022-08-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202210149532325975",
+        "sector": "Retail, Restaurants & Consumer Goods",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|SWEITZER, DENNIS",
+    "businesses": [
+      {
+        "name": "YPRIME",
+        "date": "2025-06-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202507319779660815",
+        "sector": "Technology",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.yprime.com/technology-platform/"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|THALER, PAUL",
+    "businesses": [
+      {
+        "name": "VALLEY MEDICAL GROUP",
+        "date": "2018-09-06",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201812139143445184",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|THAYER, WILLIAM",
+    "businesses": [
+      {
+        "name": "STI OPTRONICS, INC",
+        "date": "2026-03-16",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610239945187100",
+        "sector": "Technology",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.sbir.gov/portfolio/318157"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|THOMENIUS, KAI",
+    "businesses": [
+      {
+        "name": "GE GLOBAL RESEARCH",
+        "date": "2021-01-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202207089518137270",
+        "sector": "Technology",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://ieee-uffc.org/contact/kai-thomenius"
+      },
+      {
+        "name": "GENERAL ELECTRIC",
+        "date": "2012-08-19",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?12972678543",
+        "sector": "Diversified Holding Companies",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|TIPPS, STEPHEN",
+    "businesses": [
+      {
+        "name": "BAKER BOTTS LLP",
+        "date": "2021-09-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202202029491526443",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WALLACE, STEPHEN J",
+    "businesses": [
+      {
+        "name": "NIXON PEABODY LLP",
+        "date": "2020-08-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202103299442608446",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WALSH, DANIEL",
+    "businesses": [
+      {
+        "name": "HUNTINGTON NATIONAL BANK",
+        "date": "2018-11-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201906109149999880",
+        "sector": "Banking",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WARD, FRANCIS",
+    "businesses": [
+      {
+        "name": "F E WARD INC",
+        "date": "1999-02-05",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?99034383607"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WEBSTER, JAMES H.",
+    "businesses": [
+      {
+        "name": "WEBSTER MRAK & BLUMBERG",
+        "date": "2012-08-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13960806393",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WEINER, RICHARD N.",
+    "businesses": [
+      {
+        "name": "LAW OFFICES OF RICHARD N WEINER",
+        "date": "2020-09-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202010219326379204",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WEINGARTNER, JOHN",
+    "businesses": [
+      {
+        "name": "PNC",
+        "date": "2022-03-18",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202204159496578244",
+        "sector": "Banking",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WEINSTEIN, MARC H.",
+    "businesses": [
+      {
+        "name": "ZEBRA TECHNOLOGIES CORP.",
+        "date": "2026-09-11",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209919021661",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WEST, JD",
+    "businesses": [
+      {
+        "name": "NU WEST",
+        "date": "2008-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28934530246",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.city-data.com/elec2/08/elec-DENVER-CO-08-part11.html"
+      },
+      {
+        "name": "TRUE WEST PROPERTIES",
+        "date": "2006-11-04",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?27930544519",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WESTFALL, RUTH A.",
+    "businesses": [
+      {
+        "name": "AT&T",
+        "date": "2026-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916327838",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "SBC",
+        "date": "2006-01-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26930299454",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WESTFALL, RUTH ANN",
+    "businesses": [
+      {
+        "name": "AT&T",
+        "date": "2026-10-14",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916327838",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "SBC",
+        "date": "2006-01-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?26930299454",
+        "sector": "Telecom & Cable",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WHITE, ROBERT J.",
+    "businesses": [
+      {
+        "name": "AETNA",
+        "date": "2022-11-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202212089557307989",
+        "sector": "Health Insurance",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WHITLEY, BEVERLY",
+    "businesses": [
+      {
+        "name": "BELL NUNNALLY & MARTIN LLP",
+        "date": "2022-10-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202302029578123722",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WILLIAMS, ALLEN",
+    "businesses": [
+      {
+        "name": "GRIFOLS",
+        "date": "2016-09-26",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201706169056595990",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "GRIFOLS THERAPEUTICS INC.",
+        "date": "2014-10-20",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14952635347",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "TALECRIS BIOTHERAPEUTICS",
+        "date": "2010-09-28",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?11990028865",
+        "sector": "Pharma, Pharmacy & Health Products",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WILSON, HAROLD",
+    "businesses": [
+      {
+        "name": "QUOTA CONTRACT CLEANERS",
+        "date": "2022-04-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202303169579278092",
+        "sector": "Facilities & Environmental Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WILSON, ROSE",
+    "businesses": [
+      {
+        "name": "DXC TECHNOLOGY",
+        "date": "2019-09-30",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201910159163962074",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "EDS",
+        "date": "2008-04-23",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28991137853",
+        "sector": "Technology",
+        "sectorBasis": "Business activity mapping"
+      },
+      {
+        "name": "HEWLETT-PACKARD",
+        "date": "2025-12-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202604159862326485",
+        "sector": "Technology",
+        "sectorBasis": "Filing employer research"
+      },
+      {
+        "name": "UNISYS",
+        "date": "2001-03-13",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?21990225598",
+        "sector": "Other Professional & Business Services",
+        "sectorBasis": "Existing POPC sector data"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WOLFE, RHODA L.",
+    "businesses": [
+      {
+        "name": "THE ISRAEL COLLECTION",
+        "date": "2007-12-03",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?28931532460"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WOMER, RODNEY K.",
+    "businesses": [
+      {
+        "name": "NORTHROP GRUMMAN CORP",
+        "date": "2008-01-31",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?13941000214",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WORZEL, KENNETH",
+    "businesses": [
+      {
+        "name": "TEXTRON SYSTEMS",
+        "date": "2026-06-25",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610229939434797",
+        "sector": "Defense & Aerospace Contractors",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WRITER, GEORGE",
+    "businesses": [
+      {
+        "name": "THE WRITER CORPORATION",
+        "date": "2021-11-24",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202203049493736406",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Business activity source",
+        "sectorSource": "https://www.colorado.edu/alumni/events/alumni-weekend/awards/george-norlin"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|WYSOCKI, DAVID",
+    "businesses": [
+      {
+        "name": "AKLUFI & WYSOCKI",
+        "date": "2024-10-07",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202410319719899557",
+        "sector": "Law Firms & Legal Services",
+        "sectorBasis": "Business activity mapping"
+      }
+    ]
+  },
+  {
+    "donorId": "schumer|indirect|ZILKHA, ALBERT",
+    "businesses": [
+      {
+        "name": "LONG ISLAND MEDICAL IMAGING, PC (ZILKHA RADIOLOGY)",
+        "date": "2018-10-12",
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?201811289133852420",
+        "sector": "Hospitals, Health Providers & Telehealth",
+        "sectorBasis": "Filing employer research"
+      }
+    ]
+  }
+]
