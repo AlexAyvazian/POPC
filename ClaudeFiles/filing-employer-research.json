@@ -199,7 +199,10 @@
       {
         "name": "RICHARD CURTIS & ASSOCIATES",
         "date": "2024-10-24",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202506189762312942"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202506189762312942",
+        "sector": "Media & Entertainment",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.haroldober.com/richard-curtis"
       }
     ]
   },
@@ -277,7 +280,10 @@
       {
         "name": "EPPCO ENTERPRISES INC",
         "date": "2025-09-11",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875380302"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875380302",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.eppco.net/pages/about-us"
       }
     ]
   },
@@ -599,7 +605,10 @@
       {
         "name": "TRICAP HOLDINGS",
         "date": "2020-10-29",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202104159443512108"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202104159443512108",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://unoviprod.muniweb.com/media/fa5fuwq1/762020_consente.pdf"
       }
     ]
   },
@@ -1316,7 +1325,10 @@
       {
         "name": "AJS VENTURES LLC",
         "date": "2020-04-27",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007029244240510"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202007029244240510",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.bbb.org/us/co/denver/profile/investment-advisory-services/ajs-ventures-llc-1296-90237070"
       },
       {
         "name": "STARZ ENCORE GROUP LLC",
@@ -1551,7 +1563,10 @@
       {
         "name": "PENROCK HOLDINGS",
         "date": "2026-06-30",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875606981"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875606981",
+        "sector": "Real Estate & Property Management",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://embed-rech-01.dialog.cm/nhgi/docs/gateway_web"
       }
     ]
   },
@@ -1722,7 +1737,10 @@
       {
         "name": "TRAIN, SMITH COUNSEL",
         "date": "1991-11-01",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92020013396"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?92020013396",
+        "sector": "Investment, Asset Management & Securities",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.sec.gov/Archives/edgar/data/1002537/000089418925003153/ck0001002537-20241231.htm"
       }
     ]
   },
@@ -2190,7 +2208,10 @@
       {
         "name": "XBA INC",
         "date": "2026-05-15",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202606209870862138"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202606209870862138",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://independent.academia.edu/StephenCurtis1/CurriculumVitae"
       }
     ]
   },
@@ -2320,7 +2341,10 @@
       {
         "name": "ELASS EXECUTIVE ENTERPRISES INC.",
         "date": "2024-05-22",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159653736064"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159653736064",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://fitchburgwi.gov/DocumentCenter/View/17666/Final-Fire-EMS-Study-9172018"
       }
     ]
   },
@@ -2400,7 +2424,10 @@
       {
         "name": "CLEAN CONVERSION TECHNOLOGIES, INC.",
         "date": "2014-06-25",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020621943"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020621943",
+        "sector": "Facilities & Environmental Services",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.fearnotlaw.com/wsnkb/articles/failla-v-integrated-practive-solutions-ca-82416.html"
       }
     ]
   },
@@ -2976,7 +3003,10 @@
       {
         "name": "COMMUNITY RESOURCES INC",
         "date": "2003-06-05",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?23991344650"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?23991344650",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://faqhawaii.com/index.php/about/"
       },
       {
         "name": "JOHN M. KNOX & ASSOCIATES, INC.",
@@ -3051,7 +3081,10 @@
       {
         "name": "DOBBS MANAGEMENT SERVICE, LLC",
         "date": "2010-05-25",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10990914102"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?10990914102",
+        "sector": "Diversified Holding Companies",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.dobbsmanagement.com/about"
       }
     ]
   },
@@ -3177,7 +3210,10 @@
       {
         "name": "RONART INDUSTRIES INC",
         "date": "2026-09-15",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916475969"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916475969",
+        "sector": "Manufacturing & Heavy Equipment",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.manufacturinginfo.com/shopsA2Z/mia2g.htm"
       }
     ]
   },
@@ -3594,7 +3630,10 @@
       {
         "name": "WALTER PLOTCH ASSOCIATES",
         "date": "2004-06-04",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971288598"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971288598",
+        "sector": "Accounting & Consulting",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.whereorg.com/businesses/management-consulting-services-in-croton-on-hudson-ny"
       }
     ]
   },
@@ -4076,7 +4115,10 @@
       {
         "name": "RIVCOM INC.",
         "date": "2004-03-09",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971251776"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?25971251776",
+        "sector": "Technology",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.adsml.biz/the-adsml-sig/background-adsml/"
       }
     ]
   },
