@@ -4088,7 +4088,10 @@
       {
         "name": "LMG HOLDINGS, INC.",
         "date": "2014-03-04",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020294178"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?14020294178",
+        "sector": "Automotive & Marine",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.lmgholdings.com/"
       },
       {
         "name": "WOOD MATE CORPORATION",
@@ -4290,7 +4293,10 @@
       {
         "name": "F E WARD INC",
         "date": "1999-02-05",
-        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?99034383607"
+        "filing": "https://docquery.fec.gov/cgi-bin/fecimg/?99034383607",
+        "sector": "Construction & Engineering",
+        "sectorBasis": "Independent business activity research; existing POPC sector taxonomy",
+        "sectorSource": "https://www.whereorg.com/businesses/bridge-tunnel-and-elevated-highway-construction-3-in-spokane-cty-wa"
       }
     ]
   },
