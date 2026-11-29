@@ -108,7 +108,7 @@ def main():
         ["Period", "2025–2026", "", ""],
         ["Sector system", "ClaudeFiles: 63 sectors in 17 groups; donor career view", "", ""],
         ["Scope", payload["label"], "", ""],
-        ["Source", "https://popc-8rk.pages.dev/pages/" + ("schumer-" if payload["network"] == "schumer" else "") + "combined-contributions.html", "", ""],
+        ["Source", "https://peopleoverpower.pages.dev/pages/" + ("schumer-" if payload["network"] == "schumer" else "") + "combined-contributions.html", "", ""],
         ["Commit", payload["sourceCommit"], "", ""],
         ["Organization names", "Donor and employer names come from ClaudeFiles; original receipt details supply the transaction history.", "", ""],
         ["Individual names", "Exact reported names are consolidated before applying the $500 cutoff.", "", ""],
