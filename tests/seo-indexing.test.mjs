@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const base='https://popc-8rk.pages.dev';
+const base='https://peopleoverpower.pages.dev';
 const pages=[
  'index.html',
  'pages/petition.html',
