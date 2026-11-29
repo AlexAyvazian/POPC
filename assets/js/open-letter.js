@@ -1,3 +1,5 @@
+import {signatureSlot,requiredPageCount} from "./open-letter-layout.js";
+
 const byId=id=>document.getElementById(id);
 const form=byId("letter-form"),button=byId("letter-submit"),status=byId("letter-status");
 const docs={
@@ -19,19 +21,21 @@ async function buildPDF(templateUrl,signatures){
  const {PDFDocument,StandardFonts,rgb}=await import("https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/+esm");
  const bytes=await fetch(templateUrl).then(r=>{if(!r.ok)throw Error("PDF unavailable");return r.arrayBuffer()});
  const pdf=await PDFDocument.load(bytes),template=await PDFDocument.load(bytes);
- const font=await pdf.embedFont(StandardFonts.Helvetica),perPage=26;
+ const font=await pdf.embedFont(StandardFonts.Helvetica);
  const templateCount=pdf.getPageCount();
- if(templateCount<1)throw Error("Unexpected template page count");
- const signatureStart=templateCount-1,needed=Math.max(1,Math.ceil(signatures.length/perPage));
- while(pdf.getPageCount()<signatureStart+needed){const [page]=await pdf.copyPages(template,[templateCount-1]);pdf.addPage(page);}
+ if(templateCount<2)throw Error("Unexpected template page count");
+ const neededPages=requiredPageCount(templateCount,signatures.length);
+ while(pdf.getPageCount()<neededPages){const [page]=await pdf.copyPages(template,[templateCount-1]);pdf.addPage(page);}
  for(let i=0;i<signatures.length;i++){
-  const s=signatures[i],page=pdf.getPage(signatureStart+Math.floor(i/perPage)),row=i%perPage;
+  const s=signatures[i],slot=signatureSlot(i),page=pdf.getPage(slot.pageIndex);
   const text=s.full_name+" — "+s.city+", "+s.zip;
-  const width=page.getWidth(),height=page.getHeight(),y=height-72-25*row,maxWidth=Math.max(100,width-78);
-  try{const textWidth=font.widthOfTextAtSize(text,11);page.drawText(text,{x:39,y,size:Math.min(11,maxWidth/textWidth*11),font,color:rgb(.12,.12,.12)});}
+  const width=page.getWidth(),height=page.getHeight();
+  const outerMargin=39,columnGap=24,usableWidth=Math.max(200,width-(outerMargin*2)-columnGap),columnWidth=usableWidth/2;
+  const x=outerMargin+slot.column*(columnWidth+columnGap),y=height-72-25*slot.row,maxWidth=columnWidth;
+  try{const textWidth=font.widthOfTextAtSize(text,10.5);page.drawText(text,{x,y,size:Math.min(10.5,maxWidth/textWidth*10.5),font,color:rgb(.12,.12,.12)});}
   catch{
-   const c=document.createElement("canvas");c.width=1602;c.height=48;const ctx=c.getContext("2d");ctx.font="33px Arial, sans-serif";ctx.fillStyle="#202020";ctx.textBaseline="middle";ctx.fillText(text,0,24,1602);
-   const png=await pdf.embedPng(c.toDataURL("image/png"));page.drawImage(png,{x:39,y:y-3,width:maxWidth,height:16});
+   const c=document.createElement("canvas");c.width=820;c.height=48;const ctx=c.getContext("2d");ctx.font="30px Arial, sans-serif";ctx.fillStyle="#202020";ctx.textBaseline="middle";ctx.fillText(text,0,24,820);
+   const png=await pdf.embedPng(c.toDataURL("image/png"));page.drawImage(png,{x,y:y-3,width:maxWidth,height:16});
   }
  }
  return pdf.save();
