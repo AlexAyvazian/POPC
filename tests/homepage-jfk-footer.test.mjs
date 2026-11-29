@@ -32,5 +32,8 @@ test('homepage JFK footer adds a reduced-motion-safe autumn wind leaf overlay',(
   assert.match(css,/@media\(prefers-reduced-motion:reduce\)[^{]*\{[^}]*\.jfk-autumn-wind/);
   assert.match(js,/jfk-autumn-wind/);
   assert.match(js,/jfk-autumn-leaf/);
-  assert.match(js,/innerWidth<700\?12:24/);
+  assert.match(js,/innerWidth<700\\?12:28/);
+  assert.match(js,/const flowLeft = Math\.random\(\) < 0\.45/);
+  assert.match(js,/flowLeft \? rand\(52,88\)/);
+  assert.match(js,/flowLeft \? rand\(-260,-90\)/);
 });
