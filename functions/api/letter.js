@@ -67,8 +67,11 @@ export async function onRequestPost({request,env,waitUntil}){
  if(!env.LETTER_DB||!env.LETTER_TURNSTILE_SECRET)return json({error:"Signing service unavailable"},503);
  const url=new URL(request.url);
  const forwardedHost=request.headers.get("X-POPC-Public-Host");
- const allowedPublicHosts=new Set(["popc-8rk.pages.dev","peopleoverpower.pages.dev"]);
- const publicHost=forwardedHost&&allowedPublicHosts.has(forwardedHost)?forwardedHost:url.hostname;
+ const isAllowedPublicHost=(host)=>host==="popc-8rk.pages.dev"
+  ||host==="peopleoverpower.pages.dev"
+  ||/^[a-f0-9]{8}\.peopleoverpower\.pages\.dev$/.test(host)
+  ||/^[a-f0-9]{8}\.popc-8rk\.pages\.dev$/.test(host);
+ const publicHost=forwardedHost&&isAllowedPublicHost(forwardedHost)?forwardedHost:url.hostname;
  const publicOrigin=publicHost===url.hostname?url.origin:`https://${publicHost}`;
  if(request.headers.get("Origin")!==publicOrigin)return json({error:"Invalid request origin"},403);
  if(!request.headers.get("Content-Type")?.startsWith("application/json"))return json({error:"Invalid request"},415);
