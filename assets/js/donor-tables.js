@@ -1,5 +1,5 @@
 import {sectorGroups,networkData,masterSectorForRecord} from './donor-data.js?v=researched2';
-import {mountDonorVisuals} from './donor-visuals.js?v=layout4';
+import {mountDonorVisuals} from './donor-visuals.js?v=layout5';
 import {groupDonors} from './donor-groups.js?v=researched2';
 const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n/100);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -50,12 +50,6 @@ function receiptDetails(group,config){
 function table(host,key,title,description,groups,config){
  const section=document.createElement('section');section.className='donor-table-section';section.dataset.donorGroup=key;
  section.innerHTML=`<h2>${title}</h2><p>${description}</p><p class="donor-table-total">${groups.length.toLocaleString()} donors · <strong>${money(sum(groups))}</strong></p><label class="donor-search">Search this table <input type="search" placeholder="Name, employer, sector…"></label><div data-donor-visuals></div><div class="jvf-table-wrap"><table class="jvf-table"><thead><tr><th scope="col">${key==='organizations'?'PAC / organization':'Individual donor'}</th>${key==='organizations'?'':'<th scope="col">Employers</th>'}<th scope="col">Total donated</th><th scope="col">Committees &amp; receipts</th></tr></thead><tbody></tbody></table></div><div class="donor-table-pagination"><button type="button" data-prev>Previous</button><span role="status"></span><button type="button" data-next>Next</button></div>`;
- if(!host.dataset.committee){
-  const downloads=document.createElement('p');downloads.className='donor-downloads';
-  const network=host.dataset.network==='schumer'?'schumer':'jeffries';
-  downloads.innerHTML='<a data-table-download href="/data/downloads/'+network+'-'+key+'.csv" download>Download full table (CSV)</a>';
-  section.querySelector('.donor-table-total').after(downloads);
- }
  const input=section.querySelector('input'),body=section.querySelector('tbody'),prev=section.querySelector('[data-prev]'),next=section.querySelector('[data-next]'),status=section.querySelector('[role=status]');let page=0,visualQuery=null;
  const visuals=mountDonorVisuals(section.querySelector('[data-donor-visuals]'));
  function draw(){
@@ -87,11 +81,6 @@ async function start(host){
   const records=committee?await data.loadCommittee(config.find(c=>c.key===committee)):await data.loadResearchRecords();
   const groups=groupDonors(records);host.replaceChildren();
   const note=document.createElement('p');note.className='donor-table-note';note.textContent='2025–2026 · Repeat donations are combined before the $500 cutoff. Amounts exclude memos. Sectors use the researched donor career classifications.';host.append(note);
-  if(!committee){
-   const downloads=document.createElement('p');downloads.className='donor-downloads';
-   downloads.innerHTML='<a data-workbook-download href="/data/downloads/'+(schumer?'schumer':'jeffries')+'-combined-donors.xlsx" download>Download all three tables (Excel)</a><span>Complete tables, research, committee amounts and receipt details.</span>';
-   host.append(downloads);
-  }
   table(host,'organizations','PACs, Political Committees & Organizations','All organizational contributions in one table.',groups.organizations,config);
   table(host,'indirect','Indirect Donors','Individual donors with total contributions of $500 or more, including repeat gifts. Researched employer names appear beside each donor, with the original reported names retained.',groups.indirect,config);
   table(host,'small','Small Donors','Individual donors with total contributions below $500.',groups.small,config);
