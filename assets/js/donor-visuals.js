@@ -6,22 +6,36 @@ const compactMoney=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'
 function node(tag,attrs={},textValue){const n=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,String(v));if(textValue!==undefined)n.textContent=textValue;return n;}
 function svg(width,height,label){const n=node('svg',{viewBox:`0 0 ${width} ${height}`,role:'img','aria-label':label});n.append(node('title',{},label));return n;}
 function text(s,x,y,value,attrs={}){const n=node('text',{x,y,'font-size':11,fill:'#554b3f',...attrs},value);s.append(n);return n;}
-function twoLines(value,max=38){
- const words=String(value).split(/\s+/);if(String(value).length<=max||words.length<2)return [String(value)];
- let best=1,diff=Infinity,acc='';
- for(let i=0;i<words.length-1;i++){acc+=(i?' ':'')+words[i];const rest=words.slice(i+1).join(' '),d=Math.abs(acc.length-rest.length);if(acc.length<=max+12&&d<diff){best=i+1;diff=d;}}
- return [words.slice(0,best).join(' '),words.slice(best).join(' ')];
+function wrapLines(value,maxChars=38,maxLines=4){
+ const words=String(value).trim().split(/\s+/).filter(Boolean),lines=[];
+ let current='';
+ for(const word of words){
+  const next=current?current+' '+word:word;
+  if(next.length<=maxChars||!current){current=next;continue;}
+  lines.push(current);current=word;
+  if(lines.length===maxLines-1)break;
+ }
+ const consumed=lines.join(' ').split(/\s+/).filter(Boolean).length;
+ const remaining=words.slice(consumed);
+ if(lines.length===maxLines-1){
+  let last=remaining.join(' ');
+  if(last.length>maxChars)last=last.slice(0,Math.max(1,maxChars-1)).trimEnd()+'…';
+  lines.push(last);
+ }else if(current)lines.push(current);
+ return lines.length?lines:[String(value)];
 }
 function wrappedText(s,x,y,value,attrs={}){
- const lines=twoLines(value),n=node('text',{x,y,'font-size':10,fill:'#554b3f',...attrs});
- lines.forEach((line,i)=>n.append(node('tspan',{x,dy:i===0?(lines.length===2?-5:0):12},line)));s.append(n);return n;
+ const lines=wrapLines(value),n=node('text',{x,y,'font-size':10,fill:'#554b3f',...attrs});
+ const firstDy=-(lines.length-1)*5.5;
+ lines.forEach((line,i)=>n.append(node('tspan',{x,dy:i===0?firstDy:11},line)));
+ n.append(node('title',{},String(value)));s.append(n);return n;
 }
 function mark(s,tag,attrs,label,readout,focus=true){const n=node(tag,{...attrs,...(focus?{tabindex:0,role:'button','aria-label':label}:{})});n.append(node('title',{},label));const inspect=()=>{readout.textContent=label;};n.addEventListener('pointerenter',inspect);n.addEventListener('focus',inspect);n.addEventListener('click',inspect);n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inspect();}});s.append(n);return n;}
 function legend(card,items,colors){const details=document.createElement('details');details.className='dv-legend';details.open=true;const summary=document.createElement('summary');summary.textContent='Sector key and exact values';const ul=document.createElement('ul');for(const item of items){const li=document.createElement('li'),swatch=document.createElement('span');swatch.className='dv-swatch';swatch.dataset.sector=item.name;swatch.style.background=colors.get(item.name);const button=document.createElement('button');button.type='button';button.textContent=item.label;button.addEventListener('click',()=>{card.querySelector('.dv-readout').textContent=item.label;});li.append(swatch,button);ul.append(li);}details.append(summary,ul);card.append(details);}
 function card(host,kind,title,description){const f=document.createElement('figure');f.className='donor-visual-card';f.dataset.chart=kind;const cap=document.createElement('figcaption'),h=document.createElement('h3'),p=document.createElement('p');h.textContent=title;p.textContent=description;cap.append(h,p);const plot=document.createElement('div');plot.className='dv-plot';const readout=document.createElement('p');readout.className='dv-readout';readout.setAttribute('aria-live','polite');readout.textContent='Tap, focus or hover over a mark for details.';f.append(cap,plot,readout);host.append(f);return {card:f,plot,readout};}
 function empty(target,message){target.plot.textContent=message;target.readout.textContent='';}
 function horizontalBars(target,items,colors,label,format,domain){
- const w=920,left=338,right=105,top=24,rowH=34,bottom=28,h=Math.max(150,top+items.length*rowH+bottom),plotW=w-left-right;
+ const w=920,left=338,right=105,top=24,rowH=48,bottom=28,h=Math.max(150,top+items.length*rowH+bottom),plotW=w-left-right;
  const rawMin=domain?.[0]??Math.min(0,...items.map(d=>d.value)),rawMax=domain?.[1]??Math.max(0,...items.map(d=>d.value));
  let min=rawMin,max=rawMax;if(min===max){if(max===0)max=1;else if(max>0)min=0;else max=0;}
  const range=max-min||1,x=v=>left+(v-min)/range*plotW,zero=x(0),s=svg(w,h,label);
