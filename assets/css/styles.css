@@ -123,5 +123,5 @@
 .landing-page .landing-actions{padding-bottom:24px}
 .landing-jfk-footer{position:relative;width:100%;margin:0 auto;padding:0;overflow:hidden;background:#f7f7f8;isolation:isolate}
 .landing-jfk-footer img{display:block;width:min(100%,1050px,98svh);height:auto;margin:0 auto;object-fit:contain}
-.landing-jfk-footer::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:24%;pointer-events:none;background:linear-gradient(to bottom,#f7f7f8 0%,rgba(247,247,248,.72) 28%,rgba(247,247,248,.18) 72%,rgba(247,247,248,0) 100%)}
+.landing-jfk-footer::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:10%;pointer-events:none;background:linear-gradient(to bottom,#f7f7f8 0%,rgba(247,247,248,.52) 35%,rgba(247,247,248,.14) 72%,rgba(247,247,248,0) 100%)}
 @media(max-width:680px){.landing-page .landing-actions{padding-bottom:18px}.landing-jfk-footer img{width:100%}}
