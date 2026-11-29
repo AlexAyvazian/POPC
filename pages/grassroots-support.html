@@ -1,1 +1,60 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/pages/research.html"><title>Research has moved</title></head><body><p><a href="/pages/research.html">Read Our Research</a></p><p><a href="/index.html">Back to home</a></p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f7f8">
+<title>Grassroots Support Data | People Over Power Coalition</title>
+<link rel="stylesheet" href="/assets/css/styles.css?v=base-f7f7f8">
+<link rel="stylesheet" href="/assets/css/grassroots-support.css?v=live1">
+</head>
+<body class="grassroots-page">
+<a class="grassroots-back" href="/index.html" aria-label="Back to home" title="Back to home">←</a>
+<header class="site-hero grassroots-hero">
+  <img class="coalition-header" src="/assets/images/people_over_power_coalition_larger_title.png" alt="People Over Power Coalition" fetchpriority="high" decoding="async">
+</header>
+<main class="grassroots-shell">
+<header class="grassroots-header">
+  <p class="grassroots-kicker">LIVE GRASSROOTS SUPPORT DATA</p>
+  <h1>Where Open-Letter Signers Are Coming From</h1>
+  <p>Every signature added through the open-letter page signs both the Hakeem Jeffries and Chuck Schumer letters. These maps update from that same live signature record.</p>
+  <div class="grassroots-summary" aria-live="polite">
+    <strong id="grassroots-signature-count">0</strong><span>signatures</span>
+    <strong id="grassroots-city-count">0</strong><span>cities</span>
+  </div>
+</header>
+
+<section class="grassroots-map-panel" aria-labelledby="signature-cities-title">
+  <div class="grassroots-map-heading">
+    <div><p class="grassroots-eyebrow">GEOGRAPHIC REACH</p><h2 id="signature-cities-title">Signature Cities</h2></div>
+    <p>Each represented city appears once, regardless of how many people signed there.</p>
+  </div>
+  <div class="grassroots-map-wrap">
+    <svg id="signature-cities-map" class="grassroots-map" viewBox="0 0 975 610" role="img" aria-label="Map of United States cities represented among open-letter signatures"></svg>
+    <div class="grassroots-tooltip" id="cities-tooltip" hidden></div>
+  </div>
+  <p class="grassroots-map-status" id="signature-cities-status">0 signature cities</p>
+</section>
+
+<section class="grassroots-map-panel" aria-labelledby="signature-intensity-title">
+  <div class="grassroots-map-heading">
+    <div><p class="grassroots-eyebrow">SIGNATURE CONCENTRATION</p><h2 id="signature-intensity-title">Signature Intensity</h2></div>
+    <p>Circle size grows with the number of signatures from each city.</p>
+  </div>
+  <div class="grassroots-map-wrap">
+    <svg id="signature-intensity-map" class="grassroots-map" viewBox="0 0 975 610" role="img" aria-label="Map showing signature concentration by city"></svg>
+    <div class="grassroots-tooltip" id="intensity-tooltip" hidden></div>
+  </div>
+  <p class="grassroots-map-status" id="signature-intensity-status">0 signatures mapped</p>
+</section>
+
+<p class="grassroots-updated" id="grassroots-updated" aria-live="polite">Live data will appear here as signatures are added.</p>
+</main>
+<script src="/assets/vendor/d3.min.js"></script>
+<script src="/assets/vendor/topojson-client.min.js"></script>
+<script src="/assets/vendor/us-atlas-counties-albers-10m.js"></script>
+<script src="/assets/js/states.js"></script>
+<script src="/assets/js/geo-colors.js"></script>
+<script src="/assets/js/grassroots-support.js?v=live1" defer></script>
+</body>
+</html>
