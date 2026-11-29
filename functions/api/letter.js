@@ -66,7 +66,11 @@ export async function onRequestGet({request,env}){
 export async function onRequestPost({request,env,waitUntil}){
  if(!env.LETTER_DB||!env.LETTER_TURNSTILE_SECRET)return json({error:"Signing service unavailable"},503);
  const url=new URL(request.url);
- if(request.headers.get("Origin")!==url.origin)return json({error:"Invalid request origin"},403);
+ const forwardedHost=request.headers.get("X-POPC-Public-Host");
+ const allowedPublicHosts=new Set(["popc-8rk.pages.dev","peopleoverpower.pages.dev"]);
+ const publicHost=forwardedHost&&allowedPublicHosts.has(forwardedHost)?forwardedHost:url.hostname;
+ const publicOrigin=publicHost===url.hostname?url.origin:`https://${publicHost}`;
+ if(request.headers.get("Origin")!==publicOrigin)return json({error:"Invalid request origin"},403);
  if(!request.headers.get("Content-Type")?.startsWith("application/json"))return json({error:"Invalid request"},415);
  if(Number(request.headers.get("Content-Length"))>6000)return json({error:"Request too large"},413);
  try{
@@ -76,7 +80,7 @@ export async function onRequestPost({request,env,waitUntil}){
   const verify=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{method:"POST",body:new URLSearchParams({secret:env.LETTER_TURNSTILE_SECRET,response:s.token}),signal:AbortSignal.timeout(10000)});
   if(!verify.ok)return json({error:"Verification temporarily unavailable."},503);
   const challenge=await verify.json();
-  if(!challenge.success||challenge.hostname!==url.hostname||challenge.action!=="sign_letter")return json({error:"Please complete the security verification again."},400);
+  if(!challenge.success||challenge.hostname!==publicHost||challenge.action!=="sign_letter")return json({error:"Please complete the security verification again."},400);
   const key=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s.email))),b=>b.toString(16).padStart(2,"0")).join("");
   const db=env.LETTER_DB;
   const result=await db.prepare("INSERT OR IGNORE INTO signatures(full_name,city,state,zip,identity_key,signed_at,consent_version,email) VALUES(?,?,?,?,?,?,?,?)").bind(s.full_name,s.city,"",s.zip,key,new Date().toISOString(),VERSION,s.email).run();
