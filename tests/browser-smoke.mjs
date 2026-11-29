@@ -100,7 +100,7 @@ try{
    assert.equal(await host.locator('[data-donor-group=indirect] thead th').count(),4,'individual table drops the sector column');
    for(const key of ['indirect','small']){
     const section=host.locator('[data-donor-group='+key+']');
-    assert((await section.locator('thead').innerText()).includes('Reported employer'));
+    assert((await section.locator('thead').innerText()).includes('Employers'));
    }
    assert(!/review flag|confidence/i.test(await host.locator('thead').allInnerTexts().then(v=>v.join(' '))));
    if(file==='pages/combined-contributions.html'||file==='pages/schumer-combined-contributions.html'){
