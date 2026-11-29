@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://popc-8rk.pages.dev/sitemap.xml
+Sitemap: https://peopleoverpower.pages.dev/sitemap.xml
