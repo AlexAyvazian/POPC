@@ -1,0 +1,43 @@
+name: Grassroots live maps
+on:
+  push:
+    paths:
+      - 'pages/grassroots-support.html'
+      - 'pages/open-letter.html'
+      - 'assets/css/grassroots-support.css'
+      - 'assets/js/grassroots-support.js'
+      - 'assets/js/open-letter.js'
+      - 'assets/js/geo-colors.js'
+      - 'assets/js/states.js'
+      - 'assets/vendor/d3.min.js'
+      - 'assets/vendor/topojson-client.min.js'
+      - 'assets/vendor/us-atlas-counties-albers-10m.js'
+      - 'functions/api/letter.js'
+      - 'functions/lib/open-letter-validation.js'
+      - 'tests/grassroots-support.test.mjs'
+      - 'tests/grassroots-browser.mjs'
+      - '.github/workflows/grassroots-maps.yml'
+  pull_request:
+    paths:
+      - 'pages/grassroots-support.html'
+      - 'pages/open-letter.html'
+      - 'assets/css/grassroots-support.css'
+      - 'assets/js/grassroots-support.js'
+      - 'assets/js/open-letter.js'
+      - 'functions/api/letter.js'
+      - 'tests/grassroots-support.test.mjs'
+      - 'tests/grassroots-browser.mjs'
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check feature tests
+        run: node --test tests/grassroots-support.test.mjs
+      - run: npm install --no-save playwright@1.56.0
+      - run: npx playwright install --with-deps chromium
+      - name: Verify empty and populated map rendering
+        run: node tests/grassroots-browser.mjs
