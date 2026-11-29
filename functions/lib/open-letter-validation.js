@@ -7,4 +7,4 @@ export function validateSignature(input){
  return {full_name,city,email,zip,token:input.token};
 }
 export function pageNumber(v){return /^\d{1,15}$/.test(v||"")?Math.max(0,Number(v)):0;}
-export const VERSION="7df37e06172ac2ae5f03e9d995a053ab343722e4";
+export const VERSION="both:7df37e06172ac2ae5f03e9d995a053ab343722e4:c08a03189c928de89e000d907507f8659c8db4d7";
