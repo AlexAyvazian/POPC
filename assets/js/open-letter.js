@@ -1,26 +1,37 @@
 const byId=id=>document.getElementById(id);
-const form=byId("letter-form"),button=byId("letter-submit"),status=byId("letter-status"),docStatus=byId("letter-document-status");
-const originalUrl="/documents/letters/POPC%20-%20OPEN%20LETTER.pdf";
-let token="",widget=null,ready=false,busy=false,objectUrl=null,generation=0,sitekey="";
+const form=byId("letter-form"),button=byId("letter-submit"),status=byId("letter-status");
+const docs={
+ jeffries:{
+  originalUrl:"/documents/letters/POPC%20-%20OPEN%20LETTER.pdf",
+  frame:byId("jeffries-document"),download:byId("jeffries-download"),status:byId("jeffries-document-status"),objectUrl:null
+ },
+ schumer:{
+  originalUrl:"/documents/letters/POPC%20-%20OPEN%20LETTER%20-%20CHUCK%20SCHUMER.pdf",
+  frame:byId("schumer-document"),download:byId("schumer-download"),status:byId("schumer-document-status"),objectUrl:null
+ }
+};
+let token="",widget=null,ready=false,busy=false,generation=0,sitekey="";
 const tell=(node,msg,error=false)=>{node.textContent=msg;node.dataset.error=String(error)};
 function sync(){button.disabled=!(ready&&token&&!busy);}
 async function getPage(query=""){const r=await fetch("/api/letter"+query,{cache:"no-store"});if(!r.ok)throw Error("Unable to load");return r.json();}
-async function buildPDF(signatures){
+async function buildPDF(templateUrl,signatures){
  if(!signatures.length)return null;
  const {PDFDocument,StandardFonts,rgb}=await import("https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/+esm");
- const bytes=await fetch(originalUrl).then(r=>{if(!r.ok)throw Error("PDF unavailable");return r.arrayBuffer()});
+ const bytes=await fetch(templateUrl).then(r=>{if(!r.ok)throw Error("PDF unavailable");return r.arrayBuffer()});
  const pdf=await PDFDocument.load(bytes),template=await PDFDocument.load(bytes);
  const font=await pdf.embedFont(StandardFonts.Helvetica),perPage=26;
- if(pdf.getPageCount()!==3)throw Error("Unexpected template page count");
- while(pdf.getPageCount()<1+Math.ceil(signatures.length/perPage)){const [page]=await pdf.copyPages(template,[2]);pdf.addPage(page);}
+ const templateCount=pdf.getPageCount();
+ if(templateCount<1)throw Error("Unexpected template page count");
+ const signatureStart=templateCount-1,needed=Math.max(1,Math.ceil(signatures.length/perPage));
+ while(pdf.getPageCount()<signatureStart+needed){const [page]=await pdf.copyPages(template,[templateCount-1]);pdf.addPage(page);}
  for(let i=0;i<signatures.length;i++){
-  const s=signatures[i],page=pdf.getPage(1+Math.floor(i/perPage)),row=i%perPage;
+  const s=signatures[i],page=pdf.getPage(signatureStart+Math.floor(i/perPage)),row=i%perPage;
   const text=s.full_name+" — "+s.city+", "+s.zip;
-  const y=720-25*row;
-  try{const width=font.widthOfTextAtSize(text,11);page.drawText(text,{x:39,y,size:Math.min(11,534/width*11),font,color:rgb(.12,.12,.12)});}
+  const width=page.getWidth(),height=page.getHeight(),y=height-72-25*row,maxWidth=Math.max(100,width-78);
+  try{const textWidth=font.widthOfTextAtSize(text,11);page.drawText(text,{x:39,y,size:Math.min(11,maxWidth/textWidth*11),font,color:rgb(.12,.12,.12)});}
   catch{
    const c=document.createElement("canvas");c.width=1602;c.height=48;const ctx=c.getContext("2d");ctx.font="33px Arial, sans-serif";ctx.fillStyle="#202020";ctx.textBaseline="middle";ctx.fillText(text,0,24,1602);
-   const png=await pdf.embedPng(c.toDataURL("image/png"));page.drawImage(png,{x:39,y:y-3,width:534,height:16});
+   const png=await pdf.embedPng(c.toDataURL("image/png"));page.drawImage(png,{x:39,y:y-3,width:maxWidth,height:16});
   }
  }
  return pdf.save();
@@ -31,18 +42,22 @@ function archiveList(items){
  const list=document.createElement("ul");list.className="letter-archive-list";
  for(const item of items){const li=document.createElement("li"),a=document.createElement("a");a.href=item.file_path;a.textContent=new Date(item.delivered_at).toLocaleDateString()+" — "+Number(item.signature_count).toLocaleString()+" signatures";li.append(a);list.append(li);}root.append(list);
 }
+async function renderDocument(key,signatures,count,run){
+ const item=docs[key];
+ try{
+  const bytes=await buildPDF(item.originalUrl,signatures);if(run!==generation)return;
+  const old=item.objectUrl;item.objectUrl=bytes?URL.createObjectURL(new Blob([bytes],{type:"application/pdf"})):null;
+  const url=item.objectUrl||item.originalUrl;item.frame.src=url+"#toolbar=0";item.download.href=url;
+  if(old)URL.revokeObjectURL(old);
+  tell(item.status,Number(count).toLocaleString()+" signatures on this letter.");
+ }catch{tell(item.status,"The signed PDF could not be generated. The original letter remains available.",true);}
+}
 async function refresh(){
- const run=++generation;const first=await getPage();ready=first.ready;sitekey=first.sitekey;byId("letter-count").textContent=Number(first.count).toLocaleString();archiveList(first.archive);sync();
+ const run=++generation,first=await getPage();ready=first.ready;sitekey=first.sitekey;byId("letter-count").textContent=Number(first.count).toLocaleString();archiveList(first.archive);sync();
  const all=[...first.signatures];let cursor=first.next;
  while(cursor!==null){const p=await getPage("?after="+cursor+"&snapshot="+first.snapshot);all.push(...p.signatures);cursor=p.next;if(run!==generation)return;}
  if(run!==generation)return;
- try{
-  const bytes=await buildPDF(all);if(run!==generation)return;
-  const old=objectUrl;objectUrl=bytes?URL.createObjectURL(new Blob([bytes],{type:"application/pdf"})):null;
-  const url=objectUrl||originalUrl;byId("letter-document").src=url+"#toolbar=0";byId("letter-download").href=url;
-  if(old)URL.revokeObjectURL(old);
-  tell(docStatus,Number(first.count).toLocaleString()+" signatures on the current letter.");
- }catch{tell(docStatus,"The signed PDF could not be generated. The original letter remains available.",true);}
+ await Promise.all([renderDocument("jeffries",all,first.count,run),renderDocument("schumer",all,first.count,run)]);
 }
 function installChallenge(){
  if(!ready||!sitekey){tell(status,"Signing is temporarily unavailable.",true);return;}
@@ -53,9 +68,13 @@ function installChallenge(){
 }
 form.addEventListener("submit",async e=>{
  e.preventDefault();if(busy||!token||!form.reportValidity())return;busy=true;sync();
- const data=new FormData(form);tell(status,"Saving your signature…");
- try{const r=await fetch("/api/letter",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({full_name:data.get("full_name"),city:data.get("city"),zip:data.get("zip"),email:data.get("email"),consent:data.has("consent"),token})});const body=await r.json();if(!r.ok){tell(status,body.error||"Your signature could not be saved.",true);return;}form.reset();tell(status,"Your signature has been saved.");try{await refresh();}catch{tell(docStatus,"Signature saved; refresh the page to update the document.",true);}}
- catch{tell(status,"Unable to confirm the submission. Please try again.",true);}
+ const data=new FormData(form);tell(status,"Saving your signature to both letters…");
+ try{
+  const r=await fetch("/api/letter",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({full_name:data.get("full_name"),city:data.get("city"),zip:data.get("zip"),email:data.get("email"),consent:data.has("consent"),token})});
+  const body=await r.json();if(!r.ok){tell(status,body.error||"Your signature could not be saved.",true);return;}
+  form.reset();tell(status,"Your signature has been added to both letters.");
+  try{await refresh();}catch{for(const item of Object.values(docs))tell(item.status,"Signature saved; refresh the page to update the signed document.",true);}
+ }catch{tell(status,"Unable to confirm the submission. Please try again.",true);}
  finally{busy=false;token="";if(widget!==null)window.turnstile.reset(widget);sync();}
 });
-refresh().then(installChallenge).catch(()=>{tell(status,"Signing service temporarily unavailable.",true);tell(docStatus,"The original letter is available; live signatures could not be loaded.",true);byId("letter-archive").textContent="Archive unavailable.";});
+refresh().then(installChallenge).catch(()=>{tell(status,"Signing service temporarily unavailable.",true);for(const item of Object.values(docs))tell(item.status,"The original letter is available; live signatures could not be loaded.",true);byId("letter-archive").textContent="Archive unavailable.";});
