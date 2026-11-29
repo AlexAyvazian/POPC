@@ -46,6 +46,10 @@ try{
     const sectorBars=section.locator('[data-chart=sector-bars]'),donorBars=section.locator('[data-chart=donor-bars]'),plot=donorBars.locator('.dv-plot');
     assert.equal(await sectorBars.locator('.dv-plot').getAttribute('data-bar-orientation'),'horizontal','sector bars use readable horizontal rows');
     assert.equal(await plot.getAttribute('data-bar-orientation'),'horizontal','donor bars use readable horizontal rows');
+    for(const barPlot of [sectorBars.locator('.dv-plot'),plot]){
+     const labelsInside=await barPlot.locator('svg text').evaluateAll(nodes=>nodes.every(n=>{const svg=n.ownerSVGElement,box=n.getBBox(),view=svg.viewBox.baseVal;return box.x>=view.x-1&&box.x+box.width<=view.x+view.width+1;}));
+     assert(labelsInside,file+' keeps horizontal bar labels inside the SVG bounds');
+    }
     if(await plot.getAttribute('data-donor-bar-count')){
      const count=Number(await plot.getAttribute('data-donor-bar-count'));
      assert.equal(await plot.locator('rect[data-bar-value]').count(),Math.min(20,count));
@@ -91,23 +95,7 @@ try{
     const bubbleAreas=await bubble.locator('[data-bubble-dollars]').evaluateAll(nodes=>nodes.map(n=>Number(n.getAttribute('r'))**2/Math.abs(Number(n.dataset.bubbleDollars))).filter(Number.isFinite));
     if(bubbleAreas.length>1)assert(bubbleAreas.every(v=>Math.abs(v-bubbleAreas[0])<1e-8),'bubble area scales with sector contribution dollars');
    }
-   if(!await host.getAttribute('data-committee')){
-    const network=await host.getAttribute('data-network');
-    const workbook=host.locator('[data-workbook-download]');
-    assert.equal(await workbook.count(),1);
-    const [excelDownload]=await Promise.all([page.waitForEvent('download'),workbook.click()]);
-    assert.equal(await excelDownload.failure(),null);
-    assert.equal(excelDownload.suggestedFilename(),network+'-combined-donors.xlsx');
-    const excel=await fs.readFile(await excelDownload.path());assert.equal(excel.subarray(0,4).toString('hex'),'504b0304');
-    for(const section of await host.locator('[data-donor-group]').all()){
-     const key=await section.getAttribute('data-donor-group'),link=section.locator('[data-table-download]');
-     assert.equal(await link.count(),1);
-     const [csvDownload]=await Promise.all([page.waitForEvent('download'),link.click()]);
-     assert.equal(await csvDownload.failure(),null);
-     assert.equal(csvDownload.suggestedFilename(),network+'-'+key+'.csv');
-     const csv=await fs.readFile(await csvDownload.path(),'utf8');assert(csv.startsWith('\ufeff"Donor / organization","Total donated (USD)"'));
-    }
-   }
+   assert.equal(await host.locator('[data-workbook-download],[data-table-download],.donor-downloads').count(),0,file+' exposes no donor-table download controls');
    assert.equal(await host.locator('[data-donor-group=organizations] thead th').count(),3,'organization table drops the sector column');
    assert.equal(await host.locator('[data-donor-group=indirect] thead th').count(),4,'individual table drops the sector column');
    for(const key of ['indirect','small']){
@@ -130,6 +118,7 @@ try{
    const receipt=host.locator('tbody tr td:last-child details').first();
    if(await receipt.count()){await receipt.locator('summary').click();await receipt.locator('p').first().waitFor({state:'visible'});}
   }
+  assert.equal(await page.locator('#bd-download').count(),0,file+' exposes no business-directory CSV download button');
   const text=await page.locator('body').innerText();
   assert(!text.includes('Unable to load the contribution tables'),file+' failed loading');
   if(['jbpf','jcvf'].some(k=>file.includes(k==='jbpf'?'battleground':'clark-victory'))){
