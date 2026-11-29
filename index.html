@@ -15,6 +15,36 @@
 <meta property="og:url" content="https://peopleoverpower.pages.dev/">
 <meta property="og:image" content="https://peopleoverpower.pages.dev/assets/images/people_over_power_coalition_larger_title.png">
 <meta name="twitter:card" content="summary_large_image">
+  <style>
+    /* Highlight only the two primary signing actions. */
+    .landing-page .landing-actions-grid .signing-cta {
+      border-color: #b58b46;
+    }
+    .landing-page .landing-actions-grid .signing-cta::after {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border: 2px solid #d5ad61;
+      border-radius: inherit;
+      box-shadow: 0 0 5px #e4be74, 0 0 15px rgba(213, 173, 97, .7);
+      pointer-events: none;
+      opacity: .25;
+      animation: popc-signing-border-glow 3.4s ease-in-out infinite;
+    }
+    .landing-page .landing-actions-grid .signing-cta[href="/pages/open-letter.html"]::after {
+      animation-delay: -1.7s;
+    }
+    @keyframes popc-signing-border-glow {
+      0%, 100% { opacity: .25; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .landing-page .landing-actions-grid .signing-cta::after {
+        animation: none;
+        opacity: .7;
+      }
+    }
+  </style>
 </head>
 <body class="landing-page">
   <main class="landing-shell">
@@ -31,19 +61,15 @@
       <h2>Take Action:</h2>
       <p><strong>Sign the Petition</strong> — Join the Change.org petition to amplify our collective demand and bring national media attention to this movement.</p>
       <p><strong>Sign the Open Letter</strong> — Add your name to a collective letter addressed to Representative Jeffries's donors. Every 24 hours, an updated letter containing the names of its signatories is sent to the donors. Previously delivered letters remain publicly available in our archive.</p>
-      <h2>Explore the Site &amp; Stay Informed:</h2>
-      <p><strong>Grassroots support Data</strong> — View live interactive maps showing where Americans are signing from and the concentration of grassroots participation across the country.</p>
-      <p><strong>Follow the Money</strong> — Explore a comprehensive directory of Representative Jeffries's individual and political committee donors, financial contributions, and fundraising transactions for the 2025–2026 election cycle, sourced directly from Federal Election Commission records.</p>
-      <p><strong>Read our research -</strong> National media coverage has largely characterized the demand for new Democratic leadership as coming from the party’s “ultra-progressive” or “leftist” factions. Our research challenges that narrative. Explore our independent reports examining the geographic distribution of petition signatories, the concentration of grassroots participation across American cities, public opinion polling, and sentiment across social media platforms. These findings offer a deeper understanding of the voices behind this movement and the reasons for their opposition to the current leadership.</p>
       <p class="mission-closing"><strong>If politicians will not listen to the people, we will take our voices directly to those they listen to.</strong></p>
     </section>
 
     <nav class="landing-actions" aria-label="Explore and take action">
       <div class="landing-actions-grid">
-        <a class="donor-transactions-cta" href="/pages/petition.html">
+        <a class="donor-transactions-cta signing-cta" href="/pages/petition.html">
           <span>Sign the Petition</span><span class="cta-arrow" aria-hidden="true">→</span>
         </a>
-        <a class="donor-transactions-cta" href="/pages/open-letter.html">
+        <a class="donor-transactions-cta signing-cta" href="/pages/open-letter.html">
           <span>Sign the Open Letter</span><span class="cta-arrow" aria-hidden="true">→</span>
         </a>
         <a class="donor-transactions-cta" href="/pages/grassroots-support.html">
