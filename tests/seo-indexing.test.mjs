@@ -57,3 +57,12 @@ test('sitemap lists every intended public page and no private data paths',()=>{
  assert.doesNotMatch(sitemap,/\/documents\//);
  assert.doesNotMatch(sitemap,/\/tests\//);
 });
+
+
+test('all public HTML pages include the Cloudflare Web Analytics beacon',()=>{
+ for(const file of pages){
+   const html=read(file);
+   assert(html.includes('https://static.cloudflareinsights.com/beacon.min.js'),file+' loads the Cloudflare Web Analytics beacon');
+   assert.match(html,/data-cf-beacon=['"][^'"]*token[^'"]*['"]/,file+' includes a Cloudflare Web Analytics token');
+ }
+});
