@@ -125,3 +125,16 @@
 .landing-jfk-footer img{display:block;width:min(100%,1050px,98svh);height:auto;margin:0 auto;object-fit:contain}
 .landing-jfk-footer::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:10%;pointer-events:none;background:linear-gradient(to bottom,#f7f7f8 0%,rgba(247,247,248,.52) 35%,rgba(247,247,248,.14) 72%,rgba(247,247,248,0) 100%)}
 @media(max-width:680px){.landing-page .landing-actions{padding-bottom:18px}.landing-jfk-footer img{width:100%}}
+
+.jfk-autumn-wind{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.jfk-autumn-leaf{position:absolute;left:var(--start-x);top:var(--start-y);width:var(--size);height:calc(var(--size)*.58);border-radius:90% 0 90% 0;background:var(--leaf-color);opacity:0;transform-origin:52% 52%;filter:drop-shadow(0 1px 1px rgba(98,61,20,.12));animation:jfk-autumn-gust var(--duration) cubic-bezier(.42,.02,.58,.98) var(--delay) infinite;will-change:transform,opacity}
+.jfk-autumn-leaf::after{content:"";position:absolute;width:55%;height:1px;left:45%;top:49%;background:rgba(111,66,17,.38);transform-origin:left center;transform:rotate(-32deg)}
+@keyframes jfk-autumn-gust{
+  0%{opacity:0;transform:translate3d(0,0,0) rotate(var(--r0)) scale(.72)}
+  9%{opacity:.72}
+  27%{opacity:.88;transform:translate3d(var(--x1),var(--y1),0) rotate(calc(var(--r0) + 145deg)) scale(.9)}
+  51%{opacity:.8;transform:translate3d(var(--x2),var(--y2),0) rotate(calc(var(--r0) + 320deg)) scale(1)}
+  73%{opacity:.74;transform:translate3d(var(--x3),var(--y3),0) rotate(calc(var(--r0) + 510deg)) scale(.88)}
+  100%{opacity:0;transform:translate3d(var(--x4),var(--y4),0) rotate(calc(var(--r0) + 720deg)) scale(.68)}
+}
+@media(prefers-reduced-motion:reduce){.jfk-autumn-wind{display:none!important}.jfk-autumn-leaf{animation:none!important}}
