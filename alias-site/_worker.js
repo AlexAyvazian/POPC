@@ -18,3 +18,5 @@ export default {
     return response;
   }
 };
+
+// Clean public Pages entrypoint: peopleoverpower.pages.dev
