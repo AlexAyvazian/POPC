@@ -18,3 +18,19 @@ test('homepage JFK footer keeps a restrained 10 percent top-edge fade',()=>{
   assert.doesNotMatch(jfkBlock,/background:url\(/);
   assert.doesNotMatch(jfkBlock,/height:24%/);
 });
+
+test('homepage JFK footer adds a reduced-motion-safe autumn wind leaf overlay',()=>{
+  const html=read('index.html');
+  const css=read('assets/css/styles.css');
+  const js=read('assets/js/jfk-autumn-wind.js');
+
+  assert.match(html,/class="jfk-autumn-wind"/);
+  assert.match(html,/assets\/js\/jfk-autumn-wind\.js/);
+  assert.match(css,/\.jfk-autumn-wind\{/);
+  assert.match(css,/\.jfk-autumn-leaf\{/);
+  assert.match(css,/@keyframes jfk-autumn-gust/);
+  assert.match(css,/@media\(prefers-reduced-motion:reduce\)[^{]*\{[^}]*\.jfk-autumn-wind/);
+  assert.match(js,/jfk-autumn-wind/);
+  assert.match(js,/jfk-autumn-leaf/);
+  assert.match(js,/innerWidth<700\?12:24/);
+});
