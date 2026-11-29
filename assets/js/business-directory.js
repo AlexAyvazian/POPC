@@ -1,7 +1,7 @@
 import {networkData} from './donor-data.js?v=researched2';
 const network=document.querySelector('[data-donor-tables]')?.dataset.network||'jeffries';
 const {config,loadDirectoryRecords}=networkData(network);
-import {buildDirectory,selectDirectory,directoryCSV} from './business-data.js?v=claude1';
+import {buildDirectory,selectDirectory} from './business-data.js?v=claude1';
 
 const $ = id => document.getElementById(id);
 const money = n => new Intl.NumberFormat('en-US', {style:'currency',currency:'USD'}).format(n / 100);
@@ -74,17 +74,12 @@ $('bd-detail-prev').addEventListener('click', () => {detailPage--;renderDetails(
 $('bd-detail-next').addEventListener('click', () => {detailPage++;renderDetails();});
 $('bd-close').addEventListener('click', () => {closeDetails();$('bd-search').focus();});
 $('bd-reset').addEventListener('click', () => {$('bd-search').value=$('bd-sector').value=$('bd-committee').value='';$('bd-view').value='promoted';updateGroups();});
-$('bd-download').addEventListener('click', () => {
-  const url = URL.createObjectURL(new Blob(['\uFEFF'+directoryCSV(filtered)],{type:'text/csv;charset=utf-8'}));
-  const a = document.createElement('a');a.href=url;a.download='popc-business-organization-names.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-});
-
 try {
   records = await loadDirectoryRecords();
   for (const c of config) $('bd-committee').add(new Option(c.name,c.key));
   updateGroups();
   $('bd-status').textContent = `All ${config.length} committees loaded from ClaudeFiles · ${number(records.filter(r=>!r.memo).length)} direct records and ${number(records.filter(r=>r.memo).length)} memo records accounted for. Single-donor employer-only names remain preserved. The priority queue also includes single-donor employers when the donor reports a high-influence executive role; all preserved employer names remain available by search or from the Show menu.`;
-  for (const el of document.querySelectorAll('.ca-controls input,.ca-controls select,#bd-reset,#bd-download')) el.disabled=false;
+  for (const el of document.querySelectorAll('.ca-controls input,.ca-controls select,#bd-reset')) el.disabled=false;
 } catch (error) {
   $('bd-status').textContent = 'Unable to load all committee records. Reload to retry.';
   console.error(error);
