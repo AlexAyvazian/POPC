@@ -35,6 +35,7 @@ function renderCities(rows){
   .attr("cx",d=>d.p[0]).attr("cy",d=>d.p[1]).attr("r",4)
   .attr("fill",d=>colors.state(stateByAbbr[d.row.state]?.fips||"00").fill)
   .attr("fill-opacity",.88)
+  .style("filter",d=>`drop-shadow(0 0 3px ${colors.state(stateByAbbr[d.row.state]?.fips||"00").fill})`)
   .on("mouseenter",(ev,d)=>tip.show(ev,d.row)).on("mousemove",ev=>tip.move(ev)).on("mouseleave",()=>tip.hide());
 }
 function renderIntensity(rows){
