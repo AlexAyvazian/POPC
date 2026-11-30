@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {validateSignature} from '../functions/lib/open-letter-validation.js';
 import {onRequestPost} from '../functions/api/letter.js';
 
-const valid={full_name:'Test Person',city:'Fresno',zip:'93720',consent:true,token:'valid-test-token'};
+const valid={full_name:'Test Person',city:'Fresno',zip:'93720',token:'valid-test-token'};
 
 test('open-letter form does not ask signers for email',()=>{
  const html=readFileSync(new URL('../pages/open-letter.html',import.meta.url),'utf8');
@@ -15,15 +15,18 @@ test('open-letter form does not ask signers for email',()=>{
  assert.match(html,/name="full_name"[^>]*required/);
  assert.match(html,/name="city"[^>]*required/);
  assert.match(html,/name="zip"[^>]*required/);
+ assert.doesNotMatch(html,/name="consent"|I have read both open letters/);
+ assert.match(html,/Your full name, city and ZIP code will appear on both public signed letters/);
+ assert.doesNotMatch(js,/data\.has\(["']consent["']\)/);
 });
 
-test('signature validation accepts no email but still requires name, city, ZIP, consent and security token',()=>{
+test('signature validation accepts no email but still requires name, city, ZIP and security token',()=>{
  assert.deepEqual(validateSignature(valid),{full_name:'Test Person',city:'Fresno',zip:'93720',token:'valid-test-token'});
  for(const key of ['full_name','city','zip','token']){
   assert.equal(validateSignature({...valid,[key]:''}),null,key);
  }
  assert.equal(validateSignature({...valid,zip:'1234'}),null);
- assert.equal(validateSignature({...valid,consent:false}),null);
+ assert.deepEqual(validateSignature({...valid,consent:false}),validateSignature(valid));
 });
 
 test('POST signs both letters without email and prevents identical repeat signatures',async()=>{

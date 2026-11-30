@@ -79,7 +79,7 @@ export async function onRequestPost({request,env,waitUntil}){
  try{
   const raw=await request.text();if(raw.length>6000)return json({error:"Request too large"},413);
   let body;try{body=JSON.parse(raw);}catch{return json({error:"Invalid request"},400);}
-  const s=validateSignature(body);if(!s)return json({error:"Please provide your full name, city, ZIP code and consent."},400);
+  const s=validateSignature(body);if(!s)return json({error:"Please provide your full name, city and five-digit ZIP code."},400);
   const verify=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{method:"POST",body:new URLSearchParams({secret:env.LETTER_TURNSTILE_SECRET,response:s.token}),signal:AbortSignal.timeout(10000)});
   if(!verify.ok)return json({error:"Verification temporarily unavailable."},503);
   const challenge=await verify.json();

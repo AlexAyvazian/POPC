@@ -74,7 +74,7 @@ form.addEventListener("submit",async e=>{
  e.preventDefault();if(busy||!token||!form.reportValidity())return;busy=true;sync();
  const data=new FormData(form);tell(status,"Saving your signature to both letters…");
  try{
-  const r=await fetch("/api/letter",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({full_name:data.get("full_name"),city:data.get("city"),zip:data.get("zip"),consent:data.has("consent"),token})});
+  const r=await fetch("/api/letter",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({full_name:data.get("full_name"),city:data.get("city"),zip:data.get("zip"),token})});
   const body=await r.json();if(!r.ok){tell(status,body.error||"Your signature could not be saved.",true);return;}
   form.reset();tell(status,"Your signature has been added to both letters.");
   try{await refresh();}catch{for(const item of Object.values(docs))tell(item.status,"Signature saved; refresh the page to update the signed document.",true);}
