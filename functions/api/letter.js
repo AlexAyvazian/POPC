@@ -79,15 +79,15 @@ export async function onRequestPost({request,env,waitUntil}){
  try{
   const raw=await request.text();if(raw.length>6000)return json({error:"Request too large"},413);
   let body;try{body=JSON.parse(raw);}catch{return json({error:"Invalid request"},400);}
-  const s=validateSignature(body);if(!s)return json({error:"Please complete every field and give your consent."},400);
+  const s=validateSignature(body);if(!s)return json({error:"Please provide your full name, city, ZIP code and consent."},400);
   const verify=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{method:"POST",body:new URLSearchParams({secret:env.LETTER_TURNSTILE_SECRET,response:s.token}),signal:AbortSignal.timeout(10000)});
   if(!verify.ok)return json({error:"Verification temporarily unavailable."},503);
   const challenge=await verify.json();
   if(!challenge.success||challenge.hostname!==publicHost||challenge.action!=="sign_letter")return json({error:"Please complete the security verification again."},400);
-  const key=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s.email))),b=>b.toString(16).padStart(2,"0")).join("");
+  const key=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode([s.full_name.toLowerCase(),s.city.toLowerCase(),s.zip].join("\u0000")))),b=>b.toString(16).padStart(2,"0")).join("");
   const db=env.LETTER_DB;
-  const result=await db.prepare("INSERT OR IGNORE INTO signatures(full_name,city,state,zip,identity_key,signed_at,consent_version,email) VALUES(?,?,?,?,?,?,?,?)").bind(s.full_name,s.city,"",s.zip,key,new Date().toISOString(),VERSION,s.email).run();
-  if(!result.meta.changes)return json({error:"A signature has already been recorded for this email address."},409);
+  const result=await db.prepare("INSERT OR IGNORE INTO signatures(full_name,city,state,zip,identity_key,signed_at,consent_version,email) VALUES(?,?,?,?,?,?,?,?)").bind(s.full_name,s.city,"",s.zip,key,new Date().toISOString(),VERSION,"").run();
+  if(!result.meta.changes)return json({error:"A signature with this name, city and ZIP code has already been recorded."},409);
   const geoWork=ensureZipGeo(db,s.zip);
   if(typeof waitUntil==="function")waitUntil(geoWork);else await geoWork;
   return json({ok:true},201);
