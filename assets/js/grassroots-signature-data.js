@@ -1,6 +1,6 @@
-import {signatureKey} from "./open-letter-roster.js";
+import {signatureKey} from "./open-letter-roster.js?v=20261201";
 
-export const CHANGE_ORG_GEO_FILE="/data/signatures/change-org-signature-geo-2026-11-30.tsv";
+export const CHANGE_ORG_GEO_FILE="/data/signatures/change-org-signature-geo-2026-12-01.tsv";
 
 const clean=v=>String(v??"").normalize("NFC").trim().replace(/\s+/g," ");
 const coord=v=>(v===null||v===undefined||v==="")?null:(Number.isFinite(Number(v))?Number(v):null);
