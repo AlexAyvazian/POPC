@@ -75,3 +75,11 @@ test('every imported signature ZIP has a geography record',()=>{
   const missing=[...new Set(rows.map(row=>row.zip).filter(zip=>!geo.has(zip)))];
   assert.deepEqual(missing,[]);
 });
+
+
+test('signature geography loader cache-busts the checked-in geography data',async()=>{
+  let requested='';
+  const {loadSignatureGeo}=await import('../assets/js/grassroots-signature-data.js');
+  await loadSignatureGeo(async path=>{requested=path;return {ok:true,text:async()=>''};});
+  assert.equal(requested,'/data/signatures/change-org-signature-geo-2026-12-01.tsv?v=20261201-clean1');
+});
