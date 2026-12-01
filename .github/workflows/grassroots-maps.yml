@@ -18,6 +18,8 @@ on:
       - 'functions/api/letter.js'
       - 'functions/lib/open-letter-validation.js'
       - 'tests/grassroots-support.test.mjs'
+      - 'tests/open-letter-roster.test.mjs'
+      - 'tests/grassroots-imported-roster.test.mjs'
       - 'tests/grassroots-imported-roster.test.mjs'
       - 'tests/grassroots-browser.mjs'
       - '.github/workflows/grassroots-maps.yml'
@@ -33,6 +35,8 @@ on:
       - 'assets/js/open-letter.js'
       - 'functions/api/letter.js'
       - 'tests/grassroots-support.test.mjs'
+      - 'tests/open-letter-roster.test.mjs'
+      - 'tests/grassroots-imported-roster.test.mjs'
       - 'tests/grassroots-imported-roster.test.mjs'
       - 'tests/grassroots-browser.mjs'
 jobs:
