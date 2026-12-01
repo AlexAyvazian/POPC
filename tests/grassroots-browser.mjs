@@ -55,7 +55,8 @@ assert.equal(await page.locator('#signature-intensity-map .grassroots-intensity'
 assert.equal(await page.locator('#grassroots-signature-count').innerText(),'3');
 assert.equal(await page.locator('#grassroots-city-count').innerText(),'3');
 
-await page.goto(base+'/pages/open-letter.html',{waitUntil:'networkidle'});
+await page.goto(base+'/pages/open-letter.html',{waitUntil:'domcontentloaded'});
+await page.locator('#letter-form').waitFor({state:'attached'});
 assert.equal(await page.locator('#letter-form').count(),1);
 assert.equal(await page.locator('.letter-document iframe').count(),2);
 assert((await page.locator('body').innerText()).includes('Hakeem Jeffries Open Letter'));
