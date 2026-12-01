@@ -6,6 +6,9 @@ on:
       - 'pages/open-letter.html'
       - 'assets/css/grassroots-support.css'
       - 'assets/js/grassroots-support.js'
+      - 'assets/js/grassroots-signature-data.js'
+      - 'assets/js/open-letter-roster.js'
+      - 'data/signatures/change-org-signature-geo-2026-11-30.tsv'
       - 'assets/js/open-letter.js'
       - 'assets/js/geo-colors.js'
       - 'assets/js/states.js'
@@ -15,6 +18,7 @@ on:
       - 'functions/api/letter.js'
       - 'functions/lib/open-letter-validation.js'
       - 'tests/grassroots-support.test.mjs'
+      - 'tests/grassroots-imported-roster.test.mjs'
       - 'tests/grassroots-browser.mjs'
       - '.github/workflows/grassroots-maps.yml'
   pull_request:
@@ -23,9 +27,13 @@ on:
       - 'pages/open-letter.html'
       - 'assets/css/grassroots-support.css'
       - 'assets/js/grassroots-support.js'
+      - 'assets/js/grassroots-signature-data.js'
+      - 'assets/js/open-letter-roster.js'
+      - 'data/signatures/change-org-signature-geo-2026-11-30.tsv'
       - 'assets/js/open-letter.js'
       - 'functions/api/letter.js'
       - 'tests/grassroots-support.test.mjs'
+      - 'tests/grassroots-imported-roster.test.mjs'
       - 'tests/grassroots-browser.mjs'
 jobs:
   verify:
@@ -36,7 +44,7 @@ jobs:
         with:
           node-version: 22
       - name: Check feature tests
-        run: node --test tests/grassroots-support.test.mjs
+        run: node --test tests/grassroots-support.test.mjs tests/grassroots-imported-roster.test.mjs
       - run: npm install --no-save playwright@1.56.0
       - run: npx playwright install --with-deps chromium
       - name: Verify empty and populated map rendering
