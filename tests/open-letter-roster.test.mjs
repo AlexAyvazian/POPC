@@ -34,6 +34,7 @@ test('loader reads every roster chunk',async()=>{
   const calls=[];
   const rows=await loadChangeOrgRoster(async path=>{calls.push(path);return {ok:true,text:async()=>`Signer ${calls.length}\tCity\t93720\n`};});
   assert.equal(calls.length,25);
+  assert(calls.every(path=>path.endsWith('?v=20261201-clean1')));
   assert.equal(rows.length,25);
 });
 
