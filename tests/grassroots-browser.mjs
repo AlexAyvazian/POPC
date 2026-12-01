@@ -21,6 +21,8 @@ const errors=[];
 page.on('pageerror',e=>errors.push(String(e)));
 page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
 
+await page.route('https://static.cloudflareinsights.com/**',route=>route.fulfill({contentType:'text/javascript',body:''}));
+
 const emptyApi={count:0,signatures:[],archive:[],ready:false,next:null,snapshot:0,sitekey:''};
 await page.route('**/api/letter*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify(emptyApi)}));
 await page.route('**/data/signatures/change-org-signature-roster-2026-11-30-*.tsv',route=>route.fulfill({contentType:'text/tab-separated-values',body:''}));
