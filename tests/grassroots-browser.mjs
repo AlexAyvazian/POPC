@@ -25,8 +25,8 @@ await page.route('https://static.cloudflareinsights.com/**',route=>route.fulfill
 
 const emptyApi={count:0,signatures:[],archive:[],ready:false,next:null,snapshot:0,sitekey:''};
 await page.route('**/api/letter*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify(emptyApi)}));
-await page.route('**/data/signatures/change-org-signature-roster-2026-11-30-*.tsv',route=>route.fulfill({contentType:'text/tab-separated-values',body:''}));
-await page.route('**/data/signatures/change-org-signature-geo-2026-11-30.tsv',route=>route.fulfill({contentType:'text/tab-separated-values',body:''}));
+await page.route('**/data/signatures/change-org-signature-roster-*.tsv',route=>route.fulfill({contentType:'text/tab-separated-values',body:''}));
+await page.route('**/data/signatures/change-org-signature-geo-2026-12-01.tsv',route=>route.fulfill({contentType:'text/tab-separated-values',body:''}));
 
 await page.goto(base+'/pages/grassroots-support.html',{waitUntil:'networkidle'});
 assert.equal(await page.locator('.grassroots-map').count(),2);
@@ -35,15 +35,16 @@ assert.equal(await page.locator('#signature-cities-map .grassroots-dot').count()
 assert.equal(await page.locator('#signature-intensity-map .grassroots-intensity').count(),0);
 assert.equal(await page.locator('#grassroots-signature-count').innerText(),'0');
 
-await page.unroute('**/data/signatures/change-org-signature-roster-2026-11-30-*.tsv');
-await page.unroute('**/data/signatures/change-org-signature-geo-2026-11-30.tsv');
-await page.route('**/data/signatures/change-org-signature-roster-2026-11-30-*.tsv',route=>{
- const isFirst=new URL(route.request().url()).pathname.endsWith('-01.tsv');
+await page.unroute('**/data/signatures/change-org-signature-roster-*.tsv');
+await page.unroute('**/data/signatures/change-org-signature-geo-2026-12-01.tsv');
+await page.route('**/data/signatures/change-org-signature-roster-*.tsv',route=>{
+ const pathname=new URL(route.request().url()).pathname;
+ const isFirst=pathname.endsWith('change-org-signature-roster-2026-11-30-01.tsv');
  return route.fulfill({contentType:'text/tab-separated-values',body:isFirst
   ?'Signer One\tFresno\t93720\nSigner Two\tSeattle\t98118\nSigner Three\tPortland\t04101\n'
   :''});
 });
-await page.route('**/data/signatures/change-org-signature-geo-2026-11-30.tsv',route=>route.fulfill({
+await page.route('**/data/signatures/change-org-signature-geo-2026-12-01.tsv',route=>route.fulfill({
  contentType:'text/tab-separated-values',
  body:'93720\tCA\t36.8396\t-119.8004\n98118\tWA\t47.5412\t-122.268\n04101\tME\t43.6627\t-70.2568\n'
 }));

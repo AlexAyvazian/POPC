@@ -1,4 +1,7 @@
-export const CHANGE_ORG_ROSTER_FILES=Array.from({length:6},(_,i)=>`/data/signatures/change-org-signature-roster-2026-11-30-${String(i+1).padStart(2,"0")}.tsv`);
+export const CHANGE_ORG_ROSTER_FILES=[
+ ...Array.from({length:6},(_,i)=>`/data/signatures/change-org-signature-roster-2026-11-30-${String(i+1).padStart(2,"0")}.tsv`),
+ ...Array.from({length:12},(_,i)=>`/data/signatures/change-org-signature-roster-2026-12-01-${String(i+1).padStart(2,"0")}.tsv`)
+];
 
 const clean=v=>String(v??"").normalize("NFC").trim().replace(/\s+/g," ");
 

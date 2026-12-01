@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {CHANGE_ORG_ROSTER_FILES,parseRosterTsv} from '../assets/js/open-letter-roster.js';
 import {
   CHANGE_ORG_GEO_FILE,
   parseSignatureGeoTsv,
@@ -12,7 +14,7 @@ test('signature geography parser keeps ZIP, state and optional coordinates',()=>
   const geo=parseSignatureGeoTsv('93720\tCA\t36.8396\t-119.8004\n10001\tNY\t\t\n');
   assert.deepEqual(geo.get('93720'),{state:'CA',lat:36.8396,lon:-119.8004});
   assert.deepEqual(geo.get('10001'),{state:'NY',lat:null,lon:null});
-  assert.match(CHANGE_ORG_GEO_FILE,/change-org-signature-geo-2026-11-30\.tsv$/);
+  assert.match(CHANGE_ORG_GEO_FILE,/change-org-signature-geo-2026-12-01\.tsv$/);
 });
 
 test('imported signatures are enriched without putting state into the letter roster',()=>{
@@ -64,4 +66,12 @@ test('missing coordinates remain unmapped instead of becoming zero-zero',()=>{
   assert.equal(payload.cityCount,1);
   assert.equal(payload.mappedCount,0);
   assert.equal(payload.locations.length,0);
+});
+
+
+test('every imported signature ZIP has a geography record',()=>{
+  const geo=parseSignatureGeoTsv(readFileSync(new URL('..'+CHANGE_ORG_GEO_FILE,import.meta.url),'utf8'));
+  const rows=CHANGE_ORG_ROSTER_FILES.flatMap(path=>parseRosterTsv(readFileSync(new URL('..'+path,import.meta.url),'utf8')));
+  const missing=[...new Set(rows.map(row=>row.zip).filter(zip=>!geo.has(zip)))];
+  assert.deepEqual(missing,[]);
 });

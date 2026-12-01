@@ -125,11 +125,14 @@ try{
    assert(await page.locator('#jvf-individuals tbody tr').count()>0,file+' missing donor rows');
    assert.equal(await page.locator('#jvf-status').count(),0);
   }
-  if(file==='index.html'||file==='pages/schumer-transactions.html'){
+  if(['index.html','pages/transactions.html','pages/schumer-transactions.html'].includes(file)){
+   assert.equal(await page.locator('.popc-ai-launcher').count(),0,file+' must not show the AI assistant on a landing page');
+  }
+  if(file==='pages/jeff-pac.html'||file==='pages/smp-pac.html'){
    await page.locator('.popc-ai-launcher').click();
    await page.getByRole('button',{name:'Total contributions',exact:true}).click();
    await page.waitForFunction(()=>document.querySelector('.popc-ai-state')?.textContent==='Answer ready',{},{timeout:60000});
-   const answer=await page.locator('.popc-ai-messages').innerText();assert(answer.includes(file==='index.html'?'All eight committees':'All three committees'),file+': '+answer);
+   const answer=await page.locator('.popc-ai-messages').innerText();assert(answer.includes(file==='pages/jeff-pac.html'?'All eight committees':'All three committees'),file+': '+answer);
   }
   if(file==='pages/combined-contributions.html'||file==='pages/schumer-combined-contributions.html'){
    assert.equal((await page.locator('body').innerText()).includes('contributions by sector group'),false,'combined dashboards label researched sectors, not broad sector groups');
