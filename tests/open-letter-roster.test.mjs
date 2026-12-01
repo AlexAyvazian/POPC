@@ -23,10 +23,10 @@ test('signature merge removes repeated identities case-insensitively',()=>{
   ]);
 });
 
-test('checked-in Change.org rosters resolve 34,965 rows to 34,692 unique signatures',()=>{
+test('checked-in Change.org rosters resolve 34,936 rows to 34,663 unique signatures',()=>{
   const rows=CHANGE_ORG_ROSTER_FILES.flatMap(path=>parseRosterTsv(readFileSync(new URL('..'+path,import.meta.url),'utf8')));
-  assert.equal(rows.length,34965);
-  assert.equal(mergeSignatures(rows).length,34692);
+  assert.equal(rows.length,34936);
+  assert.equal(mergeSignatures(rows).length,34663);
   assert.equal(CHANGE_ORG_ROSTER_FILES.length,25);
 });
 
@@ -35,4 +35,17 @@ test('loader reads every roster chunk',async()=>{
   const rows=await loadChangeOrgRoster(async path=>{calls.push(path);return {ok:true,text:async()=>`Signer ${calls.length}\tCity\t93720\n`};});
   assert.equal(calls.length,25);
   assert.equal(rows.length,25);
+});
+
+
+test('junk signatures are removed and clear malformed names are corrected',()=>{
+  const rows=CHANGE_ORG_ROSTER_FILES.flatMap(path=>parseRosterTsv(readFileSync(new URL('..'+path,import.meta.url),'utf8')));
+  const rendered=rows.map(row=>`${row.full_name}\t${row.city}\t${row.zip}`);
+  assert(!rendered.includes('Your Mom\tAmerican Fork\t84003'));
+  assert(!rendered.some(line=>line.startsWith('Anonymous Anonymous\t')));
+  assert(!rendered.some(line=>line.startsWith('RobloxMinecraftFan 2020\t')));
+  assert(rendered.includes('Donna Carter\tHudson\t03051'));
+  assert(rendered.includes('Nancy Lockwood\tProvincetown\t02657'));
+  assert(!rendered.some(line=>line.startsWith('Donna Carter 15 Copeland Drive\t')));
+  assert(!rendered.some(line=>line.startsWith('Nancy Lockwood02657\t')));
 });
