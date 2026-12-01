@@ -1,4 +1,5 @@
 import {signatureSlot,requiredPageCount} from "./open-letter-layout.js";
+import {loadChangeOrgRoster,mergeSignatures} from "./open-letter-roster.js";
 
 const byId=id=>document.getElementById(id);
 const form=byId("letter-form"),button=byId("letter-submit"),status=byId("letter-status");
@@ -57,11 +58,15 @@ async function renderDocument(key,signatures,count,run){
  }catch{tell(item.status,"The signed PDF could not be generated. The original letter remains available.",true);}
 }
 async function refresh(){
- const run=++generation,first=await getPage();ready=first.ready;sitekey=first.sitekey;byId("letter-count").textContent=Number(first.count).toLocaleString();archiveList(first.archive);sync();
- const all=[...first.signatures];let cursor=first.next;
- while(cursor!==null){const p=await getPage("?after="+cursor+"&snapshot="+first.snapshot);all.push(...p.signatures);cursor=p.next;if(run!==generation)return;}
- if(run!==generation)return;
- await Promise.all([renderDocument("jeffries",all,first.count,run),renderDocument("schumer",all,first.count,run)]);
+ const run=++generation,first=await getPage();ready=first.ready;sitekey=first.sitekey;archiveList(first.archive);sync();
+ const importedPromise=loadChangeOrgRoster();
+ const live=[...first.signatures];let cursor=first.next;
+ while(cursor!==null){const p=await getPage("?after="+cursor+"&snapshot="+first.snapshot);live.push(...p.signatures);cursor=p.next;if(run!==generation)return;}
+ const imported=await importedPromise;if(run!==generation)return;
+ const all=mergeSignatures(imported,live);
+ byId("letter-count").textContent=Number(all.length).toLocaleString();
+ await renderDocument("jeffries",all,all.length,run);if(run!==generation)return;
+ await renderDocument("schumer",all,all.length,run);
 }
 function installChallenge(){
  if(!ready||!sitekey){tell(status,"Signing is temporarily unavailable.",true);return;}
