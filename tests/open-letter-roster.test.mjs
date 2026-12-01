@@ -27,12 +27,12 @@ test('checked-in Change.org rosters resolve 31,536 rows to 31,263 unique signatu
   const rows=CHANGE_ORG_ROSTER_FILES.flatMap(path=>parseRosterTsv(readFileSync(new URL('..'+path,import.meta.url),'utf8')));
   assert.equal(rows.length,31536);
   assert.equal(mergeSignatures(rows).length,31263);
-  assert.equal(CHANGE_ORG_ROSTER_FILES.length,12);
+  assert.equal(CHANGE_ORG_ROSTER_FILES.length,18);
 });
 
 test('loader reads every roster chunk',async()=>{
   const calls=[];
   const rows=await loadChangeOrgRoster(async path=>{calls.push(path);return {ok:true,text:async()=>`Signer ${calls.length}\tCity\t93720\n`};});
-  assert.equal(calls.length,12);
-  assert.equal(rows.length,12);
+  assert.equal(calls.length,18);
+  assert.equal(rows.length,18);
 });
