@@ -51,3 +51,17 @@ test('city aggregation counts every unique signer while drawing one point per ci
 test('grassroots page is wired to the imported roster geography module',()=>{
   assert.equal(typeof CHANGE_ORG_GEO_FILE,'string');
 });
+
+
+test('missing coordinates remain unmapped instead of becoming zero-zero',()=>{
+  const merged=mergeGeoSignatures([
+    {full_name:'No Geo',city:'Example City',zip:'99999',state:'CA',lat:null,lon:null}
+  ]);
+  assert.equal(merged[0].lat,null);
+  assert.equal(merged[0].lon,null);
+  const payload=aggregateSignatureLocations(merged);
+  assert.equal(payload.count,1);
+  assert.equal(payload.cityCount,1);
+  assert.equal(payload.mappedCount,0);
+  assert.equal(payload.locations.length,0);
+});
