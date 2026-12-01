@@ -1,10 +1,10 @@
-import {loadChangeOrgRoster} from "./open-letter-roster.js?v=20261201";
+import {loadChangeOrgRoster} from "./open-letter-roster.js?v=20261201-0526";
 import {
   loadSignatureGeo,
   enrichImportedSignatures,
   mergeGeoSignatures,
   aggregateSignatureLocations
-} from "./grassroots-signature-data.js?v=20261201";
+} from "./grassroots-signature-data.js?v=20261201-0526";
 
 const byId=id=>document.getElementById(id);
 const topology=window.US_ATLAS,colors=window.GEO_COLORS,d3=window.d3,topojson=window.topojson;
