@@ -3,6 +3,7 @@ import {signatureKey} from "./open-letter-roster.js";
 export const CHANGE_ORG_GEO_FILE="/data/signatures/change-org-signature-geo-2026-11-30.tsv";
 
 const clean=v=>String(v??"").normalize("NFC").trim().replace(/\s+/g," ");
+const coord=v=>(v===null||v===undefined||v==="")?null:(Number.isFinite(Number(v))?Number(v):null);
 
 export function parseSignatureGeoTsv(text){
  const rows=new Map();
@@ -27,8 +28,8 @@ export function enrichImportedSignatures(signatures,geoByZip){
    city:clean(signature?.city),
    zip:clean(signature?.zip),
    state:clean(geo.state).toUpperCase()||null,
-   lat:Number.isFinite(geo.lat)?geo.lat:null,
-   lon:Number.isFinite(geo.lon)?geo.lon:null
+   lat:coord(geo.lat),
+   lon:coord(geo.lon)
   };
  });
 }
@@ -39,8 +40,8 @@ function normalizedGeoSignature(signature){
   city:clean(signature?.city),
   zip:clean(signature?.zip),
   state:clean(signature?.state).toUpperCase()||null,
-  lat:Number.isFinite(Number(signature?.lat))?Number(signature.lat):null,
-  lon:Number.isFinite(Number(signature?.lon))?Number(signature.lon):null
+  lat:coord(signature?.lat),
+  lon:coord(signature?.lon)
  };
  signatureKey(normalized);
  if(normalized.state&&!/^[A-Z]{2}$/.test(normalized.state))normalized.state=null;
@@ -75,8 +76,8 @@ export function aggregateSignatureLocations(signatures){
   let group=groups.get(key);
   if(!group){group={city,state,count:0,latSum:0,lonSum:0,coordinateCount:0};groups.set(key,group);}
   group.count++;
-  const lat=Number(signature?.lat),lon=Number(signature?.lon);
-  if(Number.isFinite(lat)&&Number.isFinite(lon)){
+  const lat=coord(signature?.lat),lon=coord(signature?.lon);
+  if(lat!==null&&lon!==null){
    group.latSum+=lat;group.lonSum+=lon;group.coordinateCount++;
   }
  }
