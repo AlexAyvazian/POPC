@@ -1,5 +1,5 @@
 import {signatureSlot,requiredPageCount} from "./open-letter-layout.js";
-import {loadChangeOrgRoster,mergeSignatures} from "./open-letter-roster.js?v=20261201-0526";
+import {loadChangeOrgRoster,mergeSignatures} from "./open-letter-roster.js?v=20261201-clean1";
 
 const byId=id=>document.getElementById(id);
 const form=byId("letter-form"),button=byId("letter-submit"),status=byId("letter-status");

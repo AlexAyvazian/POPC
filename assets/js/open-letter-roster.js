@@ -1,3 +1,4 @@
+export const CHANGE_ORG_ROSTER_VERSION="20261201-clean1";
 export const CHANGE_ORG_ROSTER_FILES=[
  ...Array.from({length:6},(_,i)=>`/data/signatures/change-org-signature-roster-2026-11-30-${String(i+1).padStart(2,"0")}.tsv`),
  ...Array.from({length:19},(_,i)=>`/data/signatures/change-org-signature-roster-2026-12-01-${String(i+1).padStart(2,"0")}.tsv`)
@@ -40,7 +41,7 @@ export function mergeSignatures(...groups){
 }
 
 export async function loadChangeOrgRoster(fetcher=fetch){
- const responses=await Promise.all(CHANGE_ORG_ROSTER_FILES.map(path=>fetcher(path,{cache:"force-cache"})));
+ const responses=await Promise.all(CHANGE_ORG_ROSTER_FILES.map(path=>fetcher(`${path}?v=${CHANGE_ORG_ROSTER_VERSION}`,{cache:"force-cache"})));
  const chunks=await Promise.all(responses.map(async(response,index)=>{
   if(!response?.ok)throw new Error(`Unable to load imported signature roster chunk ${index+1}`);
   return parseRosterTsv(await response.text());
