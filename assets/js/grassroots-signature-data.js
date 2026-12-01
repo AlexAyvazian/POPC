@@ -1,6 +1,7 @@
-import {signatureKey} from "./open-letter-roster.js?v=20261201-0526";
+import {signatureKey} from "./open-letter-roster.js?v=20261201-clean1";
 
 export const CHANGE_ORG_GEO_FILE="/data/signatures/change-org-signature-geo-2026-12-01.tsv";
+export const CHANGE_ORG_GEO_VERSION="20261201-clean1";
 
 const clean=v=>String(v??"").normalize("NFC").trim().replace(/\s+/g," ");
 const coord=v=>(v===null||v===undefined||v==="")?null:(Number.isFinite(Number(v))?Number(v):null);
@@ -97,7 +98,7 @@ export function aggregateSignatureLocations(signatures){
 }
 
 export async function loadSignatureGeo(fetcher=fetch){
- const response=await fetcher(CHANGE_ORG_GEO_FILE,{cache:"force-cache"});
+ const response=await fetcher(`${CHANGE_ORG_GEO_FILE}?v=${CHANGE_ORG_GEO_VERSION}`,{cache:"force-cache"});
  if(!response?.ok)throw new Error("Unable to load imported signature geography");
  return parseSignatureGeoTsv(await response.text());
 }
