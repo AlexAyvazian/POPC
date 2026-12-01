@@ -56,7 +56,8 @@ export async function onRequestGet({request,env}){
   const after=pageNumber(url.searchParams.get("after")),supplied=url.searchParams.get("snapshot");
   const max=await db.prepare("SELECT COALESCE(MAX(id),0) AS last_id,COUNT(*) AS count FROM signatures").first();
   const snapshot=supplied===null?max.last_id:Math.min(max.last_id,pageNumber(supplied));
-  await ensureGeoTable(db);\n  const rows=await db.prepare("SELECT s.id,s.full_name,s.city,s.zip,g.state,g.lat,g.lon FROM signatures s LEFT JOIN signature_geo g ON g.zip=s.zip WHERE s.id>? AND s.id<=? ORDER BY s.id LIMIT 500").bind(after,snapshot).all();
+  await ensureGeoTable(db);
+  const rows=await db.prepare("SELECT s.id,s.full_name,s.city,s.zip,g.state,g.lat,g.lon FROM signatures s LEFT JOIN signature_geo g ON g.zip=s.zip WHERE s.id>? AND s.id<=? ORDER BY s.id LIMIT 500").bind(after,snapshot).all();
   const count=snapshot===max.last_id?max.count:(await db.prepare("SELECT COUNT(*) AS count FROM signatures WHERE id<=?").bind(snapshot).first()).count;
   let archive=[];
   if(after===0){const a=await db.prepare("SELECT delivered_at,signature_count,file_path FROM delivered_letters ORDER BY delivered_at DESC").all();archive=a.results.filter(x=>/^\/letters\/[a-zA-Z0-9_.-]+\.pdf$/.test(x.file_path));}
