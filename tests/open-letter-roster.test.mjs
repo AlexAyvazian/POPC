@@ -23,16 +23,16 @@ test('signature merge removes repeated identities case-insensitively',()=>{
   ]);
 });
 
-test('checked-in Change.org rosters resolve 31,536 rows to 31,263 unique signatures',()=>{
+test('checked-in Change.org rosters resolve 34,965 rows to 34,692 unique signatures',()=>{
   const rows=CHANGE_ORG_ROSTER_FILES.flatMap(path=>parseRosterTsv(readFileSync(new URL('..'+path,import.meta.url),'utf8')));
-  assert.equal(rows.length,31536);
-  assert.equal(mergeSignatures(rows).length,31263);
-  assert.equal(CHANGE_ORG_ROSTER_FILES.length,18);
+  assert.equal(rows.length,34965);
+  assert.equal(mergeSignatures(rows).length,34692);
+  assert.equal(CHANGE_ORG_ROSTER_FILES.length,25);
 });
 
 test('loader reads every roster chunk',async()=>{
   const calls=[];
   const rows=await loadChangeOrgRoster(async path=>{calls.push(path);return {ok:true,text:async()=>`Signer ${calls.length}\tCity\t93720\n`};});
-  assert.equal(calls.length,18);
-  assert.equal(rows.length,18);
+  assert.equal(calls.length,25);
+  assert.equal(rows.length,25);
 });
