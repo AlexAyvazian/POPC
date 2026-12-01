@@ -1,4 +1,4 @@
-import {signatureKey} from "./open-letter-roster.js?v=20261201";
+import {signatureKey} from "./open-letter-roster.js?v=20261201-0526";
 
 export const CHANGE_ORG_GEO_FILE="/data/signatures/change-org-signature-geo-2026-12-01.tsv";
 
